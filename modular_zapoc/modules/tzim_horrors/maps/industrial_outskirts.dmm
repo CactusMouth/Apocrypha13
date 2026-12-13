@@ -1,0 +1,7081 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"ac" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 4
+	},
+/turf/closed/wall/vampwall/brick_old,
+/area/space)
+"aG" = (
+/obj/structure/table/no_smooth/modular_desk/right{
+	dir = 8
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"aN" = (
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"aR" = (
+/obj/item/gun/ballistic/automatic/darkpack/fal{
+	pixel_x = -9
+	},
+/obj/item/ammo_box/magazine/darkpack762x51fal{
+	pixel_y = -6
+	},
+/obj/item/ammo_box/magazine/darkpack762x51fal{
+	pixel_y = -6;
+	pixel_x = -4
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"bb" = (
+/obj/effect/turf_decal/bordur{
+	dir = 9
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"bl" = (
+/turf/closed/wall/vampwall/flesh,
+/area/space)
+"bn" = (
+/obj/structure/barrels/rand/rusty,
+/turf/open/floor/plating/concrete,
+/area/space)
+"bV" = (
+/obj/effect/turf_decal/bordur,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"bY" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"bZ" = (
+/obj/effect/turf_decal/bordur/corner/inverse{
+	dir = 1
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"ch" = (
+/obj/effect/turf_decal/siding/brown{
+	color = "#50331a"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"cJ" = (
+/obj/machinery/door/poddoor/shutters/indestructible{
+	dir = 4
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"cS" = (
+/obj/structure/table/no_smooth/modular_desk/corner{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"dM" = (
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"dN" = (
+/obj/structure/closet/crate/coffin{
+	pixel_y = 6
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"ee" = (
+/obj/effect/turf_decal/bordur/inverse,
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"ek" = (
+/obj/structure/closet,
+/obj/machinery/light/small/red/dim/directional/south,
+/turf/open/floor/city/toilet/large,
+/area/space)
+"eU" = (
+/obj/item/clothing/mask/gas/vampire,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"eX" = (
+/obj/structure/table/no_smooth/modular_desk,
+/obj/item/paper_bin{
+	pixel_y = 7;
+	pixel_x = 8
+	},
+/obj/item/pen{
+	pixel_y = 8
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"fw" = (
+/obj/structure/vampdoor/old{
+	dir = 4
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"fz" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"fA" = (
+/obj/transfer_point_vamp{
+	id = "residential_3"
+	},
+/turf/closed/wall/vampwall/rich/old,
+/area/space)
+"fG" = (
+/obj/structure/platform/lowwall/brick_old/window/reinforced,
+/obj/structure/barricade/wooden/crude,
+/turf/open/floor/plating/rough,
+/area/space)
+"fV" = (
+/obj/structure/vampipe{
+	pixel_y = 32;
+	icon_state = "piping9"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"gh" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 6;
+	color = "#50331a"
+	},
+/obj/structure/fluff/paper/stack{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"gY" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash19"
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"hc" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash30"
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"hf" = (
+/turf/open/floor/plating/concrete,
+/area/space)
+"hg" = (
+/obj/machinery/door/poddoor/shutters/indestructible,
+/turf/open/floor/city/industrial,
+/area/space)
+"hm" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"hr" = (
+/mob/living/basic/szlachta/fister/hostile,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"hC" = (
+/obj/structure/table/no_smooth/modular_desk/left,
+/obj/item/keycard{
+	icon = 'modular_darkpack/modules/jobs/icons/id_onfloors.dmi';
+	icon_state = "red_card";
+	puzzle_id = "warehouse_boss";
+	name = "identification card";
+	desc = "An ID card, an old one that you probably cannot pass off as current... but could probably open a door or two.";
+	pixel_y = 10;
+	pixel_x = -2
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"hP" = (
+/obj/effect/decal/cleanable/blood/gibs,
+/turf/open/floor/plating/concrete,
+/area/space)
+"hT" = (
+/obj/structure/rack/tall/metal_shelf{
+	dir = 4
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"if" = (
+/obj/effect/turf_decal/siding/brown{
+	color = "#50331a"
+	},
+/obj/structure/noticeboard/directional/south,
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"iu" = (
+/obj/machinery/door/poddoor/shutters/preopen,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"ix" = (
+/obj/effect/decal/cleanable/blood/tracks,
+/turf/open/floor/plating/concrete,
+/area/space)
+"iy" = (
+/obj/transfer_point_vamp{
+	id = "residential_2"
+	},
+/turf/closed/wall/vampwall/rich/old,
+/area/space)
+"iz" = (
+/obj/structure/flora/bush/sparsegrass/style_random{
+	color = "#BA8E23"
+	},
+/turf/open/misc/grass{
+	color = "#BA8E23"
+	},
+/area/space)
+"iH" = (
+/obj/effect/turf_decal/crosswalk,
+/turf/open/floor/plating/asphalt,
+/area/space)
+"iJ" = (
+/obj/effect/turf_decal/crosswalk{
+	dir = 4
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"iK" = (
+/obj/machinery/door/poddoor/shutters,
+/turf/open/floor/plating/asphalt,
+/area/space)
+"iS" = (
+/obj/effect/decal/pallet,
+/turf/open/floor/city/industrial,
+/area/space)
+"ja" = (
+/obj/structure/closet/cardboard,
+/obj/effect/spawner/random/occult/artifact,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"jo" = (
+/obj/structure/vampdoor/old{
+	dir = 8
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"js" = (
+/obj/effect/decal/cleanable/blood/gibs/down,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"kf" = (
+/obj/structure/table,
+/obj/item/gas_can/rand,
+/obj/structure/coclock,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"kj" = (
+/obj/structure/barrels/rand{
+	pixel_x = 8;
+	pixel_y = 12
+	},
+/obj/structure/barrels/rand{
+	pixel_x = -9;
+	pixel_y = 13
+	},
+/obj/structure/barrels/rand{
+	pixel_x = -2;
+	pixel_y = 3
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"kk" = (
+/obj/effect/turf_decal/bordur{
+	dir = 6
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"kl" = (
+/obj/structure/chair/office/darkpack/black{
+	dir = 4
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"kp" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 8;
+	color = "#50331a"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"kI" = (
+/obj/effect/decal/pallet,
+/obj/item/chair/wood/darkpack{
+	pixel_y = 6
+	},
+/obj/machinery/light/small/red/dim/directional/north,
+/turf/open/floor/plating/concrete,
+/area/space)
+"kP" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash30"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"lf" = (
+/obj/machinery/light/small/broken/directional/west,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"lo" = (
+/obj/structure/table/no_smooth/modular_desk/right{
+	dir = 8
+	},
+/obj/item/flashlight/lantern/on{
+	pixel_y = 13
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"ls" = (
+/obj/structure/table,
+/obj/structure/fluff/tv{
+	pixel_y = 9
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"lx" = (
+/obj/effect/decal/cleanable/blood/gibs,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"lz" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 9
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"lC" = (
+/obj/darkpack_car/track{
+	dir = 1;
+	pixel_y = -6
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"lO" = (
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"lT" = (
+/obj/structure/railing/wooden_fence,
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"lV" = (
+/obj/structure/vampdoor/old{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/six,
+/obj/effect/mapping_helpers/door/bash_difficulty/seven,
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 4
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"mh" = (
+/obj/effect/turf_decal/bordur/corner{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"mr" = (
+/obj/structure/fluff/paper/stack{
+	dir = 1
+	},
+/turf/open/floor/wood/smooth/old,
+/area/space)
+"mQ" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash5"
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"mU" = (
+/mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"nd" = (
+/obj/machinery/light/small/red/dim/directional/north,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"ob" = (
+/obj/effect/decal/cleanable/crayon/puzzle/pin{
+	pixel_x = 4;
+	pixel_y = -8;
+	puzzle_id = "roro_factory"
+	},
+/obj/machinery/puzzle/password/pin/directional/north{
+	id = "abandoned_warehouse";
+	late_initialize_pop = 1;
+	pixel_y = 28;
+	pixel_x = 4
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"ok" = (
+/obj/machinery/door/poddoor/shutters/indestructible{
+	dir = 4;
+	id = "abandoned_warehouse"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"ow" = (
+/obj/structure/vampdoor/old,
+/obj/effect/decal/cleanable/blood/tracks,
+/turf/open/floor/plating/concrete,
+/area/space)
+"oz" = (
+/obj/structure/rack/wide/metal_shelf,
+/obj/effect/spawner/random/occult/artifact,
+/turf/open/floor/plating/concrete,
+/area/space)
+"oD" = (
+/obj/structure/barrels{
+	icon_state = "gen";
+	icon = 'modular_darkpack/modules/electricity/icons/electricity.dmi';
+	name = "old generator";
+	desc = "Power the controlled area with pure electricity. This one is old, and does not work."
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"oF" = (
+/obj/structure/closet,
+/turf/open/floor/city/toilet/large,
+/area/space)
+"oH" = (
+/obj/item/light/bulb/broken,
+/turf/open/floor/plating/concrete,
+/area/space)
+"oI" = (
+/obj/structure/rack/wide/metal_shelf{
+	dir = 8
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"pd" = (
+/obj/effect/decal/pallet,
+/turf/open/floor/plating/concrete,
+/area/space)
+"pg" = (
+/obj/structure/table,
+/obj/item/ammo_box/darkpack/c9mm{
+	pixel_y = 13
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"py" = (
+/obj/effect/spawner/random/occult/artifact,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"pF" = (
+/obj/transfer_point_vamp{
+	id = "residential_4"
+	},
+/turf/closed/wall/vampwall/rich/old,
+/area/space)
+"pN" = (
+/mob/living/basic/szlachta/hostile,
+/turf/open/floor/plating/concrete,
+/area/space)
+"pO" = (
+/mob/living/basic/szlachta/fister/hostile,
+/turf/open/floor/city/toilet/large,
+/area/space)
+"qd" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 10
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"rE" = (
+/obj/structure/table/no_smooth/large/metal,
+/turf/open/floor/city/industrial,
+/area/space)
+"rG" = (
+/obj/effect/turf_decal/crosswalk{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"rM" = (
+/obj/effect/gibspawner/human/bodypartless,
+/obj/effect/decal/cleanable/crayon/puzzle/pin{
+	pixel_y = 4;
+	puzzle_id = "abandoned_warehouse"
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"rV" = (
+/obj/structure/table/no_smooth/modular_desk/corner{
+	dir = 1
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"sb" = (
+/obj/effect/decal/graffiti/large{
+	icon_state = "graffiti2";
+	pixel_x = -15
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"sq" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 4;
+	color = "#50331a"
+	},
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash7"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"sv" = (
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/plating/concrete,
+/area/space)
+"sx" = (
+/obj/machinery/light/small/red/dim/directional/north,
+/turf/open/floor/plating/concrete,
+/area/space)
+"sM" = (
+/obj/machinery/door/poddoor/shutters/preopen,
+/turf/open/floor/plating/concrete,
+/area/space)
+"ta" = (
+/obj/effect/decal/pallet,
+/obj/structure/closet/crate/large,
+/turf/open/floor/city/industrial,
+/area/space)
+"th" = (
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"tj" = (
+/obj/effect/turf_decal/bordur/corner/inverse{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"tx" = (
+/obj/structure/table/wood{
+	is_flipped = 1
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"tC" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 6
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"tP" = (
+/obj/darkpack_car/rand{
+	access = "triad";
+	dir = 9
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"ul" = (
+/obj/transfer_point_vamp{
+	id = "residential_1"
+	},
+/obj/effect/turf_decal/bordur/inverse,
+/turf/closed/wall/vampwall/rich/old,
+/area/space)
+"ur" = (
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"uv" = (
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"uO" = (
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 4
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"uQ" = (
+/obj/structure/table,
+/obj/item/ammo_box/magazine/glock9mm,
+/obj/item/ammo_box/magazine/glock9mm{
+	pixel_y = 11;
+	pixel_x = 10
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"uS" = (
+/obj/effect/turf_decal/bordur/corner/inverse,
+/turf/open/floor/plating/asphalt,
+/area/space)
+"uT" = (
+/turf/open/floor/city/toilet/large,
+/area/space)
+"vg" = (
+/obj/structure/vampipe{
+	pixel_y = 32
+	},
+/obj/structure/table,
+/turf/open/floor/plating/concrete,
+/area/space)
+"vh" = (
+/obj/structure/rack/wide/metal_shelf,
+/turf/open/floor/city/industrial,
+/area/space)
+"vt" = (
+/obj/effect/turf_decal/bordur/inverse,
+/turf/open/floor/plating/asphalt,
+/area/space)
+"vu" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash30"
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"vC" = (
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"wq" = (
+/obj/machinery/light/small/broken/directional/north,
+/turf/open/floor/plating/concrete,
+/area/space)
+"xf" = (
+/obj/structure/vampipe{
+	pixel_y = 32;
+	icon_state = "piping6"
+	},
+/obj/structure/table,
+/turf/open/floor/plating/concrete,
+/area/space)
+"xn" = (
+/turf/open/misc/grass{
+	color = "#BA8E23"
+	},
+/area/space)
+"xo" = (
+/mob/living/basic/szlachta/fister/hostile,
+/turf/open/floor/plating/concrete,
+/area/space)
+"xC" = (
+/obj/structure/vampipe{
+	pixel_y = 32
+	},
+/obj/structure/filingcabinet/chestdrawer,
+/turf/open/floor/plating/concrete,
+/area/space)
+"xE" = (
+/obj/machinery/light/small/broken/directional/east,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"yd" = (
+/obj/effect/turf_decal/bordur{
+	dir = 1
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"yl" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash30"
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"yq" = (
+/obj/structure/table/no_smooth/modular_desk,
+/turf/open/floor/plating/concrete,
+/area/space)
+"ys" = (
+/obj/machinery/light/small/red/dim/directional/south,
+/turf/open/floor/plating/concrete,
+/area/space)
+"yA" = (
+/obj/structure/rack/wide/wood_shelf{
+	pixel_y = 12
+	},
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 1;
+	color = "#808080";
+	name = "movement tracks";
+	dry_desc = "They look like tracks left by dragging something heavy.";
+	desc = "They look like tracks left by dragging something heavy."
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"yM" = (
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"yN" = (
+/obj/effect/turf_decal/bordur/corner,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"yV" = (
+/obj/effect/turf_decal/bordur{
+	dir = 10
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"zh" = (
+/obj/structure/chair/office/darkpack/black,
+/obj/effect/decal/cleanable/blood/gibs/down,
+/turf/open/floor/plating/concrete,
+/area/space)
+"zi" = (
+/obj/structure/vampdoor/old,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/six,
+/obj/effect/mapping_helpers/door/bash_difficulty/seven,
+/turf/open/floor/plating/concrete,
+/area/space)
+"zI" = (
+/obj/effect/gibspawner/human/bodypartless,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Az" = (
+/obj/structure/table/no_smooth/modular_desk/left,
+/turf/open/floor/plating/concrete,
+/area/space)
+"AJ" = (
+/obj/fake_sarcophagus,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"AK" = (
+/obj/structure/table,
+/obj/item/paper_bin{
+	pixel_y = 6;
+	pixel_x = -3
+	},
+/obj/item/pen{
+	pixel_y = 7
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Bs" = (
+/obj/structure/filingcabinet{
+	pixel_y = 22
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Bt" = (
+/mob/living/basic/szlachta/tanker/hostile,
+/turf/open/floor/plating/concrete,
+/area/space)
+"BU" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 1;
+	color = "#50331a"
+	},
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash5"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"Ct" = (
+/obj/machinery/light/small/broken/directional/west,
+/mob/living/basic/szlachta/tanker/hostile,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Cy" = (
+/obj/structure/table,
+/obj/item/flashlight/lantern/on{
+	pixel_y = 13
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"CF" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 10;
+	color = "#50331a"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"CR" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash8"
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"Dp" = (
+/obj/structure/railing/wooden_fence{
+	dir = 8
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"Dw" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Ea" = (
+/obj/machinery/light/small/broken/directional/north,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Ee" = (
+/obj/machinery/vending/snack{
+	pixel_y = 22;
+	density = 0
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Ek" = (
+/obj/structure/vampipe{
+	icon_state = "piping7";
+	pixel_y = 32
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"EP" = (
+/obj/darkpack_car/rand{
+	access = "pentex";
+	dir = 1
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"EZ" = (
+/obj/machinery/light/floor/lamppost/four,
+/obj/effect/turf_decal/bordur{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"Fh" = (
+/turf/closed/wall/vampwall/brick_old,
+/area/space)
+"Fj" = (
+/obj/machinery/light/small/red/dim/directional/north,
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Fq" = (
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"Fr" = (
+/obj/structure/stairs/east{
+	dir = 1
+	},
+/obj/structure/barricade/wooden,
+/obj/structure/barricade/wooden/crude,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Fw" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 9;
+	color = "#50331a"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"Fy" = (
+/obj/the_matrix,
+/turf/open/floor/plating/asphalt,
+/area/space)
+"FX" = (
+/obj/effect/turf_decal/bordur{
+	dir = 5
+	},
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"FZ" = (
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Ga" = (
+/obj/structure/vampdoor/old,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Gg" = (
+/obj/structure/meateor_fluff/eyeball,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Go" = (
+/obj/structure/rack/wide/metal_shelf{
+	dir = 8
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"GF" = (
+/obj/structure/chair/wood/darkpack{
+	pixel_y = 12
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"GJ" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash8"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Hu" = (
+/obj/effect/decal/cleanable/trash,
+/turf/open/floor/city/industrial,
+/area/space)
+"Hz" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash19"
+	},
+/turf/open/floor/city/industrial,
+/area/space)
+"HD" = (
+/obj/structure/vampipe{
+	pixel_y = 32;
+	icon_state = "piping5"
+	},
+/obj/structure/closet/crate/bin,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Ic" = (
+/obj/structure/vampdoor/old,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/four,
+/obj/effect/mapping_helpers/door/bash_difficulty/five,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Ix" = (
+/obj/structure/barricade/wooden,
+/turf/open/floor/plating/concrete,
+/area/space)
+"IT" = (
+/obj/structure/bricks,
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"Jc" = (
+/obj/structure/rack/wide/metal_shelf{
+	dir = 8
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Jr" = (
+/turf/closed/wall/vampwall/rustbad,
+/area/space)
+"JU" = (
+/obj/machinery/light/small/broken/directional/east,
+/turf/open/floor/city/toilet/large,
+/area/space)
+"JZ" = (
+/obj/machinery/light/small/broken/directional/west,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Ka" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 5
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Ko" = (
+/obj/effect/decal/graffiti/large{
+	icon_state = "graffiti3";
+	pixel_x = 15
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"Kt" = (
+/obj/structure/closet,
+/obj/item/stack/dollar/rand/hundred,
+/turf/open/floor/city/toilet/large,
+/area/space)
+"Kw" = (
+/obj/structure/filingcabinet{
+	pixel_x = -6
+	},
+/obj/structure/filingcabinet{
+	pixel_x = 8
+	},
+/turf/open/floor/wood/smooth/old,
+/area/space)
+"KH" = (
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"Lp" = (
+/obj/structure/closet/crate/coffin{
+	pixel_y = 6
+	},
+/obj/item/paper{
+	default_raw_text = "More flesh required. More meat, more bones, more skin... this one will be perfect. This one will be better than all the rest. I just need more time, more resources.";
+	name = "old note";
+	desc = "Old and crumpled.";
+	pixel_y = 6
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Lt" = (
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/six,
+/obj/structure/vampdoor/old{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/door/bash_difficulty/eight,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Lz" = (
+/obj/structure/fence/door,
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"LA" = (
+/obj/effect/decal/cleanable/cardboard,
+/turf/open/floor/plating/concrete,
+/area/space)
+"LK" = (
+/obj/the_matrix,
+/turf/closed/wall/vampwall/rich/old,
+/area/space)
+"LZ" = (
+/obj/effect/turf_decal/crosswalk,
+/obj/effect/turf_decal/bordur/inverse,
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Mk" = (
+/obj/fusebox/transformer{
+	name = "jazz club transformer"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Mm" = (
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 1;
+	color = "#808080";
+	name = "movement tracks";
+	dry_desc = "They look like tracks left by dragging something heavy.";
+	desc = "They look like tracks left by dragging something heavy."
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Mu" = (
+/obj/effect/turf_decal/asphaltline/alt,
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Mx" = (
+/obj/structure/table,
+/turf/open/floor/plating/concrete,
+/area/space)
+"MI" = (
+/obj/structure/fence{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"MP" = (
+/obj/machinery/light/floor/lamppost/four,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"MR" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash8"
+	},
+/turf/open/floor/wood/smooth/old,
+/area/space)
+"MT" = (
+/obj/machinery/puzzle/keycardpad/directional/south{
+	id = "warehouse_boss"
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"MU" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 1;
+	color = "#50331a"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"MZ" = (
+/obj/structure/flora/bush/style_2{
+	color = "#BA8E23"
+	},
+/turf/open/misc/grass{
+	color = "#BA8E23"
+	},
+/area/space)
+"Nr" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 5;
+	color = "#50331a"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"Ns" = (
+/obj/structure/bonfire/fire_barrel,
+/turf/open/floor/city/industrial,
+/area/space)
+"Ny" = (
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"NA" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash8"
+	},
+/mob/living/basic/szlachta/hostile,
+/turf/open/floor/plating/concrete,
+/area/space)
+"NN" = (
+/obj/effect/turf_decal/bordur{
+	dir = 10
+	},
+/obj/machinery/light/floor/lamppost/four,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"NT" = (
+/obj/effect/decal/cleanable/trash,
+/turf/open/floor/plating/concrete,
+/area/space)
+"NW" = (
+/obj/structure/rack/wide/showcase{
+	pixel_y = 17;
+	density = 0
+	},
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 1;
+	color = "#808080";
+	name = "movement tracks";
+	dry_desc = "They look like tracks left by dragging something heavy.";
+	desc = "They look like tracks left by dragging something heavy."
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"NX" = (
+/obj/effect/decal/cleanable/blood/gibs/down,
+/obj/item/flashlight/lantern,
+/turf/open/floor/plating/concrete,
+/area/space)
+"OC" = (
+/obj/structure/platform/lowwall/brick_old/window/reinforced,
+/turf/open/floor/plating/rough,
+/area/space)
+"OR" = (
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Pk" = (
+/obj/structure/chair/office/darkpack/blue{
+	dir = 1
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"PS" = (
+/obj/structure/chair/comfy/darkpack{
+	color = "#FFECD5";
+	dir = 4
+	},
+/turf/open/floor/wood/smooth/old,
+/area/space)
+"Qf" = (
+/obj/effect/turf_decal/bordur{
+	dir = 9
+	},
+/obj/machinery/light/floor/lamppost/four,
+/turf/open/floor/plating/sidewalk,
+/area/space)
+"Qt" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash5"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Qv" = (
+/obj/item/keycard{
+	icon = 'modular_darkpack/modules/jobs/icons/id_onfloors.dmi';
+	icon_state = "red_card";
+	puzzle_id = "warehouse_boss";
+	name = "identification card";
+	desc = "An ID card, an old one that you probably cannot pass off as current... but could probably open a door or two."
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"QA" = (
+/obj/structure/guncase,
+/obj/item/gun/ballistic/automatic/pistol/darkpack/glock19,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"QS" = (
+/turf/open/floor/wood/smooth/old,
+/area/space)
+"QU" = (
+/obj/machinery/light/small/broken/directional/east,
+/turf/open/floor/plating/concrete,
+/area/space)
+"QW" = (
+/obj/structure/guncase,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Ra" = (
+/obj/structure/noticeboard/directional/south,
+/turf/open/floor/plating/concrete,
+/area/space)
+"RN" = (
+/obj/structure/filingcabinet/chestdrawer{
+	pixel_x = -7
+	},
+/obj/structure/filingcabinet{
+	pixel_x = 8
+	},
+/turf/open/floor/wood/smooth/old,
+/area/space)
+"RW" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 10
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Sb" = (
+/obj/structure/safe/open{
+	pixel_y = 11
+	},
+/obj/structure/table/reinforced,
+/obj/item/book/granter/action/spell/sacredflame{
+	name = "strange book"
+	},
+/obj/item/clothing/suit/vampire/trench/tzi,
+/obj/item/melee/sabre/vamp,
+/obj/item/gun/magic/hook,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Sd" = (
+/obj/effect/decal/graffiti/large,
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"Sj" = (
+/obj/effect/turf_decal/bordur/inverse,
+/obj/structure/roadsign/parking{
+	pixel_y = 28
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Ti" = (
+/turf/open/floor/city/industrial,
+/area/space)
+"Tw" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"TA" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 4;
+	color = "#50331a"
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"TN" = (
+/obj/effect/turf_decal/crosswalk{
+	dir = 4
+	},
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Uc" = (
+/obj/structure/fluff/paper/stack{
+	dir = 6
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"Ul" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash7"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Uz" = (
+/obj/machinery/puzzle/password/pin/directional/north{
+	id = "abandoned_warehouse";
+	late_initialize_pop = 1;
+	pixel_y = 28;
+	pixel_x = 4;
+	icon = 'modular_darkpack/modules/vaults/icons/keypad.dmi';
+	icon_state = "keypad"
+	},
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"UW" = (
+/obj/machinery/puzzle/keycardpad/directional/south{
+	id = "warehouse_boss"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"Vl" = (
+/obj/structure/table/no_smooth/modular_desk,
+/obj/item/paper{
+	default_raw_text = "They know we are here. Sentries have spotted their movements outside the corner store, it is only a matter of time until they make their move. We have to make ours first.";
+	name = "old note";
+	desc = "Old and crumpled.";
+	pixel_y = 6
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"VU" = (
+/obj/structure/vampdoor/old{
+	dir = 4
+	},
+/turf/open/floor/city/toilet/large,
+/area/space)
+"VW" = (
+/obj/structure/closet,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Wn" = (
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Wv" = (
+/obj/structure/extinguisher_cabinet/directional/west,
+/turf/open/floor/plating/concrete,
+/area/space)
+"WA" = (
+/obj/structure/stairs/east{
+	dir = 1
+	},
+/obj/structure/rack/tall/store_shelf,
+/turf/open/floor/plating/concrete,
+/area/space)
+"WG" = (
+/obj/effect/decal/cleanable/trash{
+	icon_state = "trash19"
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"WW" = (
+/obj/effect/turf_decal/bordur/corner/inverse{
+	dir = 8
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+"Xb" = (
+/obj/item/shard{
+	pixel_x = -6;
+	pixel_y = 7
+	},
+/obj/item/shard{
+	pixel_x = 18
+	},
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Xf" = (
+/obj/structure/chair/old/tzimisce{
+	dir = 1
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"XI" = (
+/obj/structure/rack/wide/metal_shelf{
+	dir = 8
+	},
+/obj/item/flashlight/lantern/on{
+	pixel_y = 13
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"XW" = (
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 1
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/space)
+"Ya" = (
+/obj/effect/turf_decal/siding/brown{
+	dir = 1;
+	color = "#50331a"
+	},
+/obj/structure/fluff/paper/stack{
+	dir = 8
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/space)
+"Yk" = (
+/obj/effect/decal/cleanable/blood/gibs/core,
+/turf/open/indestructible/necropolis/air,
+/area/space)
+"Yx" = (
+/obj/structure/barricade/wooden/crude,
+/obj/structure/platform/lowwall/brick_old,
+/turf/open/floor/plating/rough,
+/area/space)
+"YJ" = (
+/obj/machinery/light/small/broken/directional/east,
+/turf/open/floor/wood/smooth/old,
+/area/space)
+"YW" = (
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/floor/plating/concrete,
+/area/space)
+"YY" = (
+/obj/effect/decal/cleanable/blood/footprints,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Za" = (
+/obj/effect/decal/pallet,
+/obj/structure/closet/crate/large,
+/turf/open/floor/plating/concrete,
+/area/space)
+"Zh" = (
+/obj/structure/vampipe{
+	pixel_y = 32
+	},
+/turf/open/floor/plating/concrete,
+/area/space)
+"ZN" = (
+/turf/cordon,
+/area/space)
+"ZP" = (
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/floor/city/industrial,
+/area/space)
+"ZX" = (
+/obj/effect/turf_decal/crosswalk,
+/obj/effect/turf_decal/bordur/inverse{
+	dir = 1
+	},
+/turf/open/floor/plating/asphalt,
+/area/space)
+
+(1,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+"}
+(2,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+ZN
+"}
+(3,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fh
+ul
+iy
+fA
+pF
+Fh
+Fh
+IT
+gY
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+ja
+Fh
+ZN
+"}
+(4,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fh
+IT
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fh
+Fh
+Fh
+ZN
+"}
+(5,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fh
+Fh
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Fy
+ac
+ZN
+"}
+(6,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fh
+Fq
+vt
+FZ
+FZ
+Wn
+yV
+Fh
+lO
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Fy
+Fh
+ZN
+"}
+(7,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Fy
+Fh
+ZN
+"}
+(8,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+FZ
+FZ
+FZ
+FZ
+FZ
+Dw
+Dw
+Dw
+FZ
+FZ
+FZ
+FZ
+FZ
+Dw
+Dw
+Dw
+FZ
+FZ
+FZ
+FZ
+FZ
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Fy
+Fh
+ZN
+"}
+(9,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fh
+Fh
+Fh
+ZN
+"}
+(10,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+Fh
+Fh
+Fh
+Fh
+Fh
+hf
+Fh
+Fh
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+FZ
+FZ
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fh
+ZN
+"}
+(11,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+lO
+lT
+xn
+Fh
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+cJ
+cJ
+cJ
+cJ
+cJ
+Jr
+Jr
+Fh
+cJ
+cJ
+cJ
+cJ
+cJ
+Fh
+Fh
+Fh
+cJ
+cJ
+cJ
+cJ
+cJ
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(12,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+lO
+lT
+MZ
+Fh
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+Fh
+Fh
+bl
+Jr
+Fh
+Ti
+Ti
+Ti
+Ti
+Ti
+Fh
+bl
+bl
+Ti
+Ti
+Ti
+Ti
+Ti
+bl
+Jr
+Fh
+Ti
+Ti
+Ti
+Ti
+Ti
+Fh
+bl
+bl
+bl
+Fh
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(13,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+lO
+lT
+iz
+Fh
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+Fh
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+ta
+iS
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+bl
+Fh
+hc
+lO
+Fh
+ZN
+"}
+(14,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+lO
+lT
+xn
+Fh
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Jr
+Fh
+bl
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+CR
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(15,1,1) = {"
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+lO
+lO
+Dp
+Fh
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+Fh
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+vh
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+bl
+Ny
+Ti
+Ti
+Fh
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(16,1,1) = {"
+ZN
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Jr
+Fh
+bl
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+bl
+bl
+Ny
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+ta
+Ti
+Ny
+Ny
+Gg
+Ti
+Fh
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(17,1,1) = {"
+ZN
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+fz
+bb
+Fq
+LZ
+iH
+iH
+ZX
+Fq
+yV
+yN
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Jr
+Jr
+bl
+Ti
+Ti
+Ti
+Ti
+Gg
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+bl
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Go
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Fh
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(18,1,1) = {"
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+fz
+Qf
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+Fq
+NN
+ur
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+bl
+Ti
+Ti
+iS
+Ti
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Hz
+Gg
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+yl
+Ti
+Ti
+Ti
+Ny
+bl
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(19,1,1) = {"
+ZN
+Fh
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+bb
+Fq
+Fq
+WW
+lz
+FZ
+FZ
+RW
+uS
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+bl
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Hu
+Ti
+Ny
+Ny
+Ti
+bl
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(20,1,1) = {"
+ZN
+Fh
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+WW
+lz
+FZ
+FZ
+FZ
+FZ
+RW
+uS
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+Fh
+Ti
+Ti
+yl
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ns
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+bl
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(21,1,1) = {"
+ZN
+Fh
+LK
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+TN
+Tw
+lz
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+RW
+Tw
+TN
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+Tw
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Jr
+Fh
+Fh
+ta
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ns
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Jr
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(22,1,1) = {"
+ZN
+Fh
+LK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+rG
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+rG
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+Jr
+Ti
+Ti
+Ti
+Ti
+Ny
+bl
+Ny
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+bl
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(23,1,1) = {"
+ZN
+Fh
+LK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+rG
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+rG
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Wn
+Fq
+Fq
+Fh
+Fh
+bl
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+bl
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Gg
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Jr
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(24,1,1) = {"
+ZN
+Fh
+LK
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+iJ
+Dw
+Ka
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+tC
+Dw
+iJ
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+Dw
+tj
+Fq
+Fq
+Fh
+Fh
+Fh
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Fh
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(25,1,1) = {"
+ZN
+Fh
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+bZ
+Ka
+FZ
+FZ
+FZ
+FZ
+tC
+tj
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fh
+Fh
+bl
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ns
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ny
+Ti
+mQ
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+bl
+bl
+Ny
+Ti
+bl
+Fh
+Sd
+lO
+Fh
+ZN
+"}
+(26,1,1) = {"
+ZN
+Fh
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+FX
+Fq
+Fq
+bZ
+Ka
+FZ
+FZ
+tC
+tj
+Fq
+Fq
+kk
+dM
+dM
+dM
+dM
+dM
+dM
+FX
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fh
+Fh
+bl
+Ti
+Ny
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ny
+Ny
+Ny
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+bl
+bl
+Ny
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(27,1,1) = {"
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+yd
+MP
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+kk
+EZ
+mh
+lO
+lO
+lO
+lO
+lO
+lO
+Jr
+Jr
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Jr
+Jr
+Fh
+Fh
+Fh
+Fh
+bl
+Ti
+Ti
+Ti
+Ti
+Ti
+Gg
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+zI
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ns
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(28,1,1) = {"
+ZN
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+Fq
+LZ
+iH
+iH
+ZX
+Fq
+bV
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Jr
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Jr
+Jr
+Fh
+bl
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ny
+Ti
+Ny
+Ny
+js
+Ny
+Yk
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Fh
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(29,1,1) = {"
+ZN
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+bV
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+fG
+tx
+hf
+JZ
+Az
+hf
+hf
+Fh
+hf
+hf
+JZ
+hf
+hf
+Fh
+Ti
+Ti
+Ti
+Ti
+Ti
+Go
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+Ny
+Ny
+mU
+AJ
+rM
+Ny
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Jr
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(30,1,1) = {"
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+bV
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+OC
+yA
+Mm
+hf
+yq
+Pk
+hf
+Jr
+hf
+Ul
+hf
+hf
+hf
+hg
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Go
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+zI
+Ny
+lx
+Ny
+Ny
+Ny
+Ti
+Ny
+Ny
+Ny
+Ny
+Ny
+Ny
+Ny
+Ti
+mQ
+Ti
+Jr
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(31,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hT
+hf
+hT
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+bV
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+OC
+Mm
+Mm
+hf
+rV
+aG
+hf
+Fh
+hf
+hf
+hf
+hf
+NT
+hg
+Ti
+Ti
+Ti
+Ti
+Ny
+bl
+bl
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ny
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Gg
+Ny
+Ti
+Fh
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(32,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+iK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Wn
+Fq
+bV
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+hf
+hf
+hf
+hf
+hf
+hg
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ny
+Ny
+Ny
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(33,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+iK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Wn
+Fq
+bV
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+zi
+GF
+hf
+hf
+hf
+hf
+hf
+Ga
+hf
+hf
+GJ
+hf
+hf
+hg
+Ti
+Ti
+Ti
+Ti
+Ny
+vu
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ny
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ns
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(34,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+iK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Wn
+Fq
+bV
+lO
+lO
+MT
+lO
+Qv
+lO
+lO
+vC
+Fh
+hf
+sv
+hf
+hf
+hf
+hf
+Fh
+sx
+hf
+hf
+hf
+hf
+hg
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ns
+Ti
+Ti
+Ny
+Ti
+Hu
+Ti
+Ny
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+bl
+bl
+Ny
+Ti
+Ti
+Ti
+bl
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(35,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Fq
+yV
+ur
+ur
+ur
+ur
+ob
+ur
+ur
+yM
+Yx
+Xb
+hf
+hf
+hf
+hf
+hf
+Fh
+hf
+hf
+hf
+hf
+UW
+Fh
+Ti
+mQ
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Gg
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+bl
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(36,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+dM
+dM
+dM
+dM
+dM
+dM
+dM
+dM
+FX
+KH
+OC
+NW
+Mm
+hf
+hf
+hf
+Fh
+Fh
+Fh
+Fh
+fw
+Fh
+Fh
+Fh
+Fh
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ny
+iS
+Ti
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(37,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+vt
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+yd
+Fq
+OC
+Mm
+Mm
+QU
+hf
+Fh
+Fh
+tx
+hf
+hf
+hf
+hf
+kP
+Fh
+Fh
+ZP
+Ti
+Ti
+Ti
+rE
+Ny
+Ny
+Ti
+Ny
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+rE
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(38,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+iK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+RW
+lz
+FZ
+FZ
+FZ
+FZ
+FZ
+Mu
+Mu
+yd
+Fq
+Fh
+Fh
+Jr
+Fh
+Fh
+Fh
+tx
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Jr
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ny
+bl
+Ti
+Ti
+Ny
+Ny
+Ti
+Ns
+Ti
+Ti
+Hu
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(39,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+iK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+tC
+Ka
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+lC
+yd
+Fq
+Fh
+Fh
+hf
+hf
+Fh
+wq
+hf
+hf
+hf
+hf
+hf
+hf
+ys
+Fh
+Fh
+Ti
+Ti
+Ny
+Ny
+rE
+Ti
+bl
+bl
+Ny
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Fh
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(40,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+iK
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+Wn
+vt
+FZ
+Mu
+Mu
+FZ
+FZ
+Mu
+Mu
+yd
+Fq
+Fh
+Fh
+zh
+ix
+ow
+ix
+hf
+hf
+pN
+hf
+hf
+pd
+hf
+Fh
+Fh
+Ny
+Ny
+Ny
+Ti
+Ti
+Ny
+Ny
+Ny
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+kl
+Ti
+Gg
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Fh
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(41,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+Sj
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+yd
+Fq
+Fh
+Fh
+hf
+NX
+Jr
+WG
+hf
+hf
+hf
+hf
+hf
+hf
+Za
+Jr
+bl
+Ti
+Ti
+Ti
+Ti
+kj
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+CR
+Ti
+Ny
+bl
+Gg
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Jr
+Fh
+sb
+lO
+Fh
+ZN
+"}
+(42,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Fq
+Fq
+Fq
+Fq
+Fq
+vt
+FZ
+FZ
+Wn
+vt
+FZ
+Mu
+Mu
+FZ
+FZ
+Mu
+Mu
+yd
+Fq
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Jr
+hf
+Qt
+hf
+hf
+hf
+Jr
+bl
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Ti
+Ti
+yl
+Ti
+Ti
+Ny
+bl
+bl
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ti
+Hz
+Ti
+Ti
+Jr
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(43,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+RW
+lz
+FZ
+EP
+FZ
+FZ
+FZ
+FZ
+FZ
+yd
+Fq
+Fh
+Fh
+oF
+uT
+Ny
+uT
+VW
+Fh
+YW
+hf
+hf
+hf
+hf
+Jr
+bl
+Ti
+CR
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(44,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+Sd
+lO
+lO
+Fq
+Fq
+vt
+FZ
+FZ
+tC
+Ka
+FZ
+Mu
+Mu
+FZ
+FZ
+Mu
+Mu
+yd
+Fq
+Fh
+Fh
+Kt
+uT
+uT
+uT
+VW
+Fh
+kI
+xo
+hf
+hf
+hf
+Fh
+bl
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+ta
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+bl
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(45,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fq
+Fq
+ee
+Dw
+Dw
+hm
+vt
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+yd
+Fq
+Fh
+Fh
+VW
+uT
+pO
+uT
+oF
+Jr
+hf
+hf
+hf
+NA
+hf
+Fh
+Fh
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ti
+Ny
+Ny
+Ti
+Ti
+Ti
+Ti
+Ti
+bl
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(46,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fq
+Fq
+Fq
+Fq
+Fq
+bY
+vt
+FZ
+Mu
+Mu
+FZ
+FZ
+Mu
+Mu
+yd
+Fq
+Jr
+bl
+VW
+uT
+uT
+uT
+oF
+Jr
+Za
+hf
+hf
+hf
+hf
+Fh
+Fh
+Fh
+Jr
+Jr
+Fh
+bl
+Fh
+bl
+bl
+bl
+bl
+Jr
+Fh
+bl
+bl
+bl
+Fh
+Fh
+bl
+bl
+bl
+Jr
+Fh
+bl
+bl
+bl
+bl
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+Fh
+ZN
+"}
+(47,1,1) = {"
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+Fq
+Fq
+Fq
+Fq
+bY
+vt
+FZ
+FZ
+tP
+FZ
+FZ
+FZ
+FZ
+yd
+Fq
+Jr
+bl
+VW
+Ny
+uT
+uT
+ek
+Fh
+pd
+pd
+hf
+hf
+hf
+Fh
+Fh
+Fh
+Fh
+bl
+bl
+bl
+Fh
+Jr
+Fh
+Fh
+Fh
+Fh
+bl
+bl
+Fh
+Jr
+Jr
+Fh
+bl
+Fh
+Fh
+Fh
+Fh
+Jr
+Jr
+Fh
+Fh
+Fh
+Fh
+Fh
+Jr
+Jr
+lO
+lO
+Fh
+ZN
+"}
+(48,1,1) = {"
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+bY
+vt
+FZ
+Mu
+Mu
+FZ
+FZ
+Mu
+Mu
+yd
+Fq
+Jr
+bl
+VW
+uT
+uT
+JU
+oF
+Fh
+pd
+hf
+hf
+hf
+hf
+Fh
+bl
+Ny
+Mx
+lf
+Ny
+Ny
+Fh
+Ny
+Ny
+Fh
+RN
+mr
+QS
+Ny
+Ct
+QS
+QS
+MR
+Ny
+bl
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(49,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+bY
+vt
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+FZ
+yd
+Fq
+Fh
+Fh
+bl
+Fh
+VU
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+jo
+Fh
+Fh
+Ek
+hf
+hf
+hf
+hf
+Ny
+Fh
+Ny
+hf
+Jr
+Kw
+Fw
+kp
+kp
+kp
+CF
+QS
+QS
+Ny
+bl
+Jr
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(50,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+qd
+ur
+ur
+ur
+ur
+ur
+ur
+ur
+ur
+bb
+Fq
+Fh
+Fh
+sx
+hf
+Ny
+Ny
+Ny
+hf
+hf
+Fh
+Ee
+hf
+Ny
+Fh
+Zh
+oI
+pN
+hf
+hf
+hf
+Ga
+hf
+hf
+Fh
+QS
+BU
+th
+hC
+Uc
+ch
+QS
+QS
+QS
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(51,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fq
+Fh
+bl
+hf
+hf
+hf
+Ny
+Ny
+hf
+hf
+Ga
+hf
+hf
+Ny
+Fh
+HD
+hf
+hf
+Ny
+hf
+hf
+Fh
+Ny
+hf
+Fh
+QS
+MU
+th
+Vl
+Xf
+ch
+Fh
+Uz
+QS
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(52,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+bl
+Ny
+Ny
+xE
+Ny
+hf
+Ny
+Ny
+Fh
+hf
+hf
+hf
+Fh
+fV
+oI
+Ny
+Ny
+hf
+hf
+Fh
+nd
+hf
+Ic
+QS
+MU
+th
+eX
+th
+if
+Fh
+Fh
+ok
+Fh
+Fh
+Ko
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(53,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+Fh
+Fh
+bl
+bl
+Fh
+Lt
+Fh
+Fh
+Fh
+Ea
+hf
+pN
+Fh
+xC
+Ny
+hf
+hf
+Bt
+hf
+bl
+Ny
+hf
+bl
+QS
+Ya
+th
+cS
+lo
+ch
+Fh
+oz
+hf
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(54,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+lO
+Fh
+Fh
+uQ
+hf
+Wv
+hf
+Ny
+hf
+Ny
+Fh
+Ny
+hf
+hf
+Fh
+vg
+hf
+hf
+hf
+hf
+hf
+bl
+hf
+Ny
+Fh
+OR
+Nr
+sq
+TA
+TA
+gh
+Fh
+aR
+hf
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(55,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fh
+Fh
+ls
+Pk
+Ny
+hf
+hf
+hf
+Ny
+Jr
+Ny
+hf
+hf
+Fh
+xf
+Mx
+Cy
+dN
+dN
+Lp
+Fh
+hf
+Ny
+Fh
+Ny
+hr
+Ny
+QS
+YJ
+PS
+Fh
+Sb
+QU
+Fh
+Jr
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(56,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fh
+Fh
+AK
+Cy
+hf
+pN
+hf
+Ny
+hf
+Jr
+hf
+Ny
+hf
+Fh
+Fh
+Fh
+bl
+bl
+Jr
+Fh
+Fh
+hf
+hf
+Fh
+bl
+Fh
+Fh
+bl
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Jr
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(57,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Jr
+Fh
+kf
+hf
+hf
+hf
+hf
+Ny
+ys
+Fh
+sx
+hf
+hf
+Ny
+Ny
+hf
+oH
+hf
+Ny
+hf
+xo
+Ny
+Ny
+hf
+Ny
+Fh
+Ny
+Jc
+eU
+Jc
+vu
+oI
+hf
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(58,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fh
+Jr
+ls
+Pk
+hf
+hf
+Ny
+Ny
+Ra
+Fh
+Ny
+Ny
+hf
+hf
+xo
+hf
+hf
+hf
+hf
+Ny
+hf
+Ny
+hf
+hf
+hf
+Ga
+hf
+Ny
+Ny
+Ny
+hf
+hf
+hf
+Fh
+Jr
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(59,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+lO
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fh
+Fh
+pg
+Mx
+Bs
+Ny
+Ny
+pN
+Fh
+Fh
+Fh
+Fh
+Fh
+fw
+Fh
+Fh
+Fh
+Jr
+Fh
+Fh
+Fh
+Fh
+Jr
+Jr
+Fh
+Fh
+hf
+oI
+hf
+XI
+hf
+oI
+Ny
+bl
+Jr
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(60,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+hf
+Fh
+lO
+lO
+lO
+Fh
+Fh
+oD
+hf
+Ny
+Ny
+hf
+hf
+sM
+QA
+Fh
+Fr
+bn
+hf
+hf
+hf
+LA
+hf
+hf
+hf
+hf
+hP
+YY
+hf
+ys
+Fh
+Fj
+hf
+hf
+hf
+hf
+hr
+Ny
+bl
+Jr
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(61,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+lO
+Fh
+Fh
+Mk
+hf
+QU
+hf
+hf
+hf
+iu
+QW
+Fh
+WA
+Ix
+LA
+hf
+hf
+hf
+hf
+hf
+hf
+QU
+hf
+hf
+uO
+hf
+Fh
+hf
+oI
+hf
+Jc
+py
+Jc
+xE
+bl
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(62,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+lO
+lO
+Fh
+Fh
+Fh
+Fh
+Fh
+Jr
+Jr
+Fh
+bl
+bl
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+lV
+Fh
+Fh
+Fh
+Fh
+bl
+bl
+bl
+bl
+bl
+bl
+Jr
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(63,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+lO
+lO
+Fh
+Fh
+Fh
+Jr
+Jr
+Fh
+Fh
+Jr
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Jr
+Jr
+Jr
+Fh
+Jr
+Fh
+Fh
+Fh
+Fh
+aN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(64,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+lO
+lO
+lO
+lO
+Lz
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+uv
+lO
+lO
+lO
+XW
+XW
+aN
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+MI
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(65,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+lO
+lO
+lO
+lO
+lO
+MI
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+uv
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Lz
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+lO
+Fh
+ZN
+"}
+(66,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+Fh
+ZN
+"}
+(67,1,1) = {"
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+ZN
+"}

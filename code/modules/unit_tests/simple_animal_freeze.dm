@@ -8,6 +8,7 @@
 		/mob/living/simple_animal/hostile,
 		/mob/living/simple_animal/hostile/asteroid,
 		/mob/living/simple_animal/hostile/asteroid/elite,
+		/mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination, // APOC ADDITION - (Abomination)
 		/mob/living/simple_animal/hostile/asteroid/elite/broodmother,
 		/mob/living/simple_animal/hostile/asteroid/elite/broodmother_child,
 		/mob/living/simple_animal/hostile/asteroid/elite/herald,

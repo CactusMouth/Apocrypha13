@@ -290,3 +290,9 @@
 	icon = 'icons/obj/smooth_structures/darkpack/mojave/brick/wall.dmi'
 	frill_icon = 'icons/obj/smooth_structures/darkpack/mojave/brick/frill.dmi'
 */
+
+/turf/closed/wall/vampwall/flesh
+	name = "flesh wall"
+	desc = "A mass of flesh and bone, skin and muscle in a horrid construct. It twitches every so often."
+	icon = 'icons/obj/smooth_structures/darkpack/wall/flesh/wall.dmi'
+	frill_icon = 'icons/obj/smooth_structures/darkpack/wall/flesh/frill.dmi'
