@@ -21,3 +21,29 @@
 	name = "Garage"
 	icon_state = "shop"
 	fire_controled = TRUE
+
+/obj/transfer_point_vamp/industrial_area
+	id = "industrial_area"
+	var/locked = TRUE
+
+/obj/transfer_point_vamp/industrial_area/Initialize(mapload) // totally not stolen from the pentex poi
+	. = ..()
+	icon = 'modular_zapoc/modules/mapping/icons/z_travel.dmi'
+	icon_state = "matrix_blocked"
+	addtimer(CALLBACK(src, PROC_REF(unlock)), 30 MINUTES, TIMER_UNIQUE | TIMER_DELETE_ME)
+
+/obj/transfer_point_vamp/industrial_area/transfer_atom(atom/movable/arrived)
+	if(locked)
+		return
+	else
+		. = ..()
+
+/obj/transfer_point_vamp/industrial_area/proc/unlock()
+	icon = src::icon
+	icon_state = src::icon_state
+	locked = FALSE
+
+/obj/transfer_point_vamp/industrial_area/examine(mob/user)
+	. = ..()
+	if(locked)
+		. += span_warning("You can't go that way yet.")

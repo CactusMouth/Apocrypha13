@@ -631,6 +631,15 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/fishermanswharf/suburbs/rooftops)
+"ek" = (
+/obj/effect/mapping_helpers/deleter{
+	objs_to_del = list(/obj/transfer_point_vamp/industrial_area);
+	chance_to_del = 66;
+	name = "Delete Industrial POI 66 chance"
+	},
+/obj/transfer_point_vamp/industrial_area,
+/turf/open/floor/plating/sidewalk,
+/area/vtm/interior)
 "el" = (
 /obj/structure/chair/sofa/corp/corner{
 	dir = 4
@@ -6544,7 +6553,13 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/fishermanswharf/ghetto)
 "TF" = (
-/turf/closed/indestructible/the_matrix,
+/obj/effect/mapping_helpers/deleter{
+	objs_to_del = list(/obj/effect/decal/garou_glyph/toxic, /obj/transfer_point_vamp/forest/pentex);
+	chance_to_del = 66;
+	name = "Delete Pentex POI and Garou Glyph 66 chance"
+	},
+/obj/transfer_point_vamp/industrial_area,
+/turf/open/floor/plating/sidewalk,
 /area/vtm/interior)
 "TG" = (
 /obj/effect/turf_decal/bordur/corner{
@@ -18738,8 +18753,8 @@ wP
 wP
 vW
 Su
-Su
 kk
+ek
 TF
 TF
 TF
@@ -18845,7 +18860,7 @@ rk
 wP
 wP
 wP
-wP
+kk
 kk
 kk
 kk

@@ -4,29 +4,29 @@
 	dir = 4
 	},
 /turf/closed/wall/vampwall/brick_old,
-/area/space)
+/area/vtm)
 "ag" = (
 /obj/structure/reagent_dispensers/fueltank,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "ao" = (
 /obj/item/smartphone/payphone{
 	pixel_y = 22
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "aG" = (
 /obj/structure/table/no_smooth/modular_desk/right{
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "aN" = (
 /obj/effect/decal/cleanable/blood/footprints{
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "aR" = (
 /obj/item/gun/ballistic/automatic/darkpack/fal{
 	pixel_x = -9
@@ -39,77 +39,77 @@
 	pixel_x = -4
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "aT" = (
 /obj/machinery/light/floor/lamppost/one{
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "bb" = (
 /obj/effect/turf_decal/bordur{
 	dir = 9
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "bl" = (
 /turf/closed/wall/vampwall/flesh,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "bn" = (
 /obj/structure/barrels/rand/rusty,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "bv" = (
 /obj/effect/decal/cleanable/blood/drip,
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "bJ" = (
 /obj/structure/sign/flag/california/directional/north,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "bV" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "bY" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 1
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "bZ" = (
 /obj/effect/turf_decal/bordur/corner/inverse{
 	dir = 1
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ch" = (
 /obj/effect/turf_decal/siding/brown{
 	color = "#50331a"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "cl" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 1
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "co" = (
 /obj/effect/decal/pallet,
 /obj/structure/closet/cardboard,
 /obj/effect/spawner/random/occult/artifact,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "cv" = (
 /obj/structure/bonfire/prelit/fire_barrel,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "cF" = (
 /obj/machinery/light/floor/lamppost/one,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "cH" = (
 /obj/structure/rack/wide/metal_shelf,
 /obj/item/wirecutters{
@@ -141,93 +141,97 @@
 	anchored = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "cJ" = (
 /obj/machinery/door/poddoor/shutters/indestructible{
 	dir = 4
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "cS" = (
 /obj/structure/table/no_smooth/modular_desk/corner{
 	dir = 1
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
+"cW" = (
+/obj/structure/vampdoor/old,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "db" = (
 /obj/machinery/light/small/red/dim/directional/east,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "dg" = (
 /obj/structure/closet/crate/large{
 	pixel_x = -7;
 	pixel_y = -21
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "dm" = (
 /obj/structure/table,
 /obj/item/wirecutters/pliers/bad,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "dn" = (
 /obj/structure/closet/crate/large,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "dM" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "dN" = (
 /obj/structure/closet/crate/coffin{
 	pixel_y = 6
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "dU" = (
 /obj/effect/decal/cleanable/cardboard,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ee" = (
 /obj/effect/turf_decal/bordur/inverse,
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 8
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ek" = (
 /obj/structure/closet,
 /obj/machinery/light/small/red/dim/directional/south,
 /turf/open/floor/city/toilet/large,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "eq" = (
 /obj/structure/chair/plastic/darkpack{
 	dir = 8;
 	pixel_y = -1
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "eC" = (
 /obj/effect/decal/cleanable/blood/oil,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "eK" = (
 /obj/machinery/vending/cigarette/shelf{
 	density = 0;
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "eM" = (
 /obj/effect/spawner/random/stray_animal,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "eU" = (
 /obj/item/clothing/mask/gas/vampire,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "eX" = (
 /obj/structure/table/no_smooth/modular_desk,
 /obj/item/paper_bin{
@@ -238,37 +242,35 @@
 	pixel_y = 8
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "fw" = (
 /obj/structure/vampdoor/old{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "fz" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "fA" = (
-/obj/transfer_point_vamp{
-	id = "residential_3"
-	},
-/turf/closed/wall/vampwall/rich/old,
-/area/space)
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/shop/industrial_outskirts)
 "fG" = (
 /obj/structure/platform/lowwall/brick_old/window/reinforced,
 /obj/structure/barricade/wooden/crude,
 /turf/open/floor/plating/rough,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "fV" = (
 /obj/structure/vampipe{
 	pixel_y = 32;
 	icon_state = "piping9"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "gh" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 6;
@@ -278,13 +280,13 @@
 	dir = 1
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "gD" = (
 /obj/item/smartphone/payphone{
 	pixel_y = 22
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "gG" = (
 /obj/item/kirbyplants/darkpack/random{
 	pixel_x = 9;
@@ -292,41 +294,41 @@
 	},
 /obj/machinery/light/directional/east,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "gM" = (
 /obj/effect/decal/pallet{
 	pixel_x = -3;
 	pixel_y = 4
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "gY" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash19"
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "gZ" = (
 /obj/structure/barrels/rand/plural,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "hb" = (
 /obj/structure/table/no_smooth/wood/cablereel,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "hc" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash30"
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "hf" = (
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "hg" = (
 /obj/machinery/door/poddoor/shutters/indestructible,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "hm" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 1
@@ -335,11 +337,14 @@
 	dir = 8
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "hr" = (
 /mob/living/basic/szlachta/fister/hostile,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
+"hv" = (
+/turf/closed/wall/vampwall/brick_old,
+/area/vtm/outside/industrial_outskirts)
 "hC" = (
 /obj/structure/table/no_smooth/modular_desk/left,
 /obj/item/keycard{
@@ -352,11 +357,11 @@
 	pixel_x = -2
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "hK" = (
 /obj/structure/chair/plastic/darkpack,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "hL" = (
 /obj/structure/table,
 /obj/item/paper_bin{
@@ -364,11 +369,11 @@
 	},
 /obj/item/pen/fourcolor,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "hP" = (
 /obj/effect/decal/cleanable/blood/gibs,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "hT" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 4
@@ -377,28 +382,31 @@
 	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "if" = (
 /obj/effect/turf_decal/siding/brown{
 	color = "#50331a"
 	},
 /obj/structure/noticeboard/directional/south,
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "iu" = (
 /obj/machinery/door/poddoor/shutters/preopen,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
+"iw" = (
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 4
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "ix" = (
 /obj/effect/decal/cleanable/blood/tracks,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "iy" = (
-/obj/transfer_point_vamp{
-	id = "residential_2"
-	},
-/turf/closed/wall/vampwall/rich/old,
-/area/space)
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/garage)
 "iz" = (
 /obj/structure/flora/bush/sparsegrass/style_random{
 	color = "#BA8E23"
@@ -406,11 +414,11 @@
 /turf/open/misc/grass{
 	color = "#BA8E23"
 	},
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "iH" = (
 /obj/effect/turf_decal/crosswalk,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "iJ" = (
 /obj/effect/turf_decal/crosswalk{
 	dir = 4
@@ -419,11 +427,11 @@
 	dir = 8
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "iK" = (
 /obj/machinery/door/poddoor/shutters,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "iQ" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 8
@@ -432,41 +440,45 @@
 	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "iS" = (
 /obj/effect/decal/pallet,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "ja" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
+"jc" = (
+/obj/machinery/light/small/red/dim/directional/north,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/garage)
 "jo" = (
 /obj/structure/vampdoor/old{
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "js" = (
 /obj/effect/decal/cleanable/blood/gibs/down,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "jQ" = (
 /obj/structure/chair/office/darkpack/blue{
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "jX" = (
 /obj/structure/sign/poster/city_large/electra/old/directional/north,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "kf" = (
 /obj/structure/table,
 /obj/item/gas_can/rand,
 /obj/structure/coclock,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "kj" = (
 /obj/structure/barrels/rand{
 	pixel_x = 8;
@@ -481,32 +493,47 @@
 	pixel_y = 3
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "kk" = (
 /obj/effect/turf_decal/bordur{
 	dir = 6
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "kl" = (
 /obj/structure/chair/office/darkpack/black{
 	dir = 4
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "km" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash30"
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
+"ko" = (
+/obj/structure/table,
+/obj/structure/vampfence/rich{
+	pixel_y = 7
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/shop/industrial_outskirts)
 "kp" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 8;
 	color = "#50331a"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
+"ku" = (
+/obj/structure/closet/crate/bin{
+	pixel_x = 9;
+	pixel_y = 11;
+	density = 0
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/shop/industrial_outskirts)
 "kI" = (
 /obj/effect/decal/pallet,
 /obj/item/chair/wood/darkpack{
@@ -514,21 +541,21 @@
 	},
 /obj/machinery/light/small/red/dim/directional/north,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "kP" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash30"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "kT" = (
 /mob/living/basic/szlachta/fister/hostile,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "lf" = (
 /obj/machinery/light/small/broken/directional/west,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "lo" = (
 /obj/structure/table/no_smooth/modular_desk/right{
 	dir = 8
@@ -537,46 +564,46 @@
 	pixel_y = 13
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "ls" = (
 /obj/structure/table,
 /obj/structure/fluff/tv{
 	pixel_y = 9
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "lw" = (
 /obj/effect/decal/cleanable/garbage,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "lx" = (
 /obj/effect/decal/cleanable/blood/gibs,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "lz" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 9
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "lC" = (
 /obj/darkpack_car/track{
 	dir = 1;
 	pixel_y = -6
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "lO" = (
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "lQ" = (
 /obj/item/weldingtool,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "lT" = (
 /obj/structure/railing/wooden_fence,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "lV" = (
 /obj/structure/vampdoor/old{
 	dir = 4
@@ -588,35 +615,35 @@
 	dir = 4
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "lY" = (
 /obj/structure/fence/corner{
 	dir = 5
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "mh" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "mr" = (
 /obj/structure/fluff/paper/stack{
 	dir = 1
 	},
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "my" = (
 /obj/structure/rack/food/rand,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "mQ" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash5"
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "mS" = (
 /obj/structure/barrels/rand{
 	pixel_x = 8;
@@ -631,55 +658,55 @@
 	pixel_y = 3
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "mU" = (
 /mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "nd" = (
 /obj/machinery/light/small/red/dim/directional/north,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "nr" = (
 /obj/structure/chair/plastic/darkpack{
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "nR" = (
 /obj/machinery/light/floor/lamppost/one{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ob" = (
 /obj/structure/table/no_smooth/wood/cablereel,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ok" = (
 /obj/machinery/door/poddoor/shutters/indestructible{
 	dir = 4;
 	id = "abandoned_warehouse"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "oq" = (
 /obj/structure/extinguisher_cabinet/directional/east,
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 4
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "ow" = (
 /obj/structure/vampdoor/old,
 /obj/effect/decal/cleanable/blood/tracks,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "oz" = (
 /obj/structure/rack/wide/metal_shelf,
 /obj/effect/spawner/random/occult/artifact,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "oD" = (
 /obj/structure/barrels{
 	icon_state = "gen";
@@ -688,72 +715,70 @@
 	desc = "Power the controlled area with pure electricity. This one is old, and does not work."
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "oF" = (
 /obj/structure/closet,
 /turf/open/floor/city/toilet/large,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "oH" = (
 /obj/item/light/bulb/broken,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "oI" = (
 /obj/structure/rack/wide/metal_shelf{
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "oK" = (
 /obj/structure/hydrant,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "pc" = (
 /obj/structure/table,
 /obj/item/mop,
 /obj/item/reagent_containers/cup/bucket,
 /obj/item/storage/bag/trash,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "pd" = (
 /obj/effect/decal/pallet,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "pg" = (
 /obj/structure/table,
 /obj/item/ammo_box/darkpack/c9mm{
 	pixel_y = 13
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "py" = (
 /obj/effect/spawner/random/occult/artifact,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "pA" = (
 /obj/structure/fence/corner{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "pF" = (
-/obj/transfer_point_vamp{
-	id = "residential_4"
-	},
-/turf/closed/wall/vampwall/rich/old,
-/area/space)
+/obj/transfer_point_vamp/industrial_area,
+/turf/open/floor/plating/asphalt,
+/area/vtm)
 "pN" = (
 /mob/living/basic/szlachta/hostile,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "pO" = (
 /mob/living/basic/szlachta/fister/hostile,
 /turf/open/floor/city/toilet/large,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "pS" = (
 /obj/effect/decal/pallet,
 /obj/structure/closet/crate/large,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "pV" = (
 /obj/structure/closet/crate/bin{
 	pixel_x = -8;
@@ -761,13 +786,13 @@
 	},
 /obj/effect/decal/cleanable/cardboard,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "qd" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 10
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "qe" = (
 /obj/structure/table,
 /obj/structure/vampfence/rich{
@@ -779,25 +804,33 @@
 	dir = 4
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "ql" = (
 /obj/item/light/bulb/broken,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
+"qz" = (
+/obj/structure/vampdoor/old,
+/obj/effect/mapping_helpers/door/lock,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/garage)
 "qG" = (
 /obj/structure/hedge,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
+"qZ" = (
+/turf/closed/wall/vampwall/brick_old,
+/area/vtm/interior/shop/industrial_outskirts)
 "rE" = (
 /obj/structure/table/no_smooth/large/metal,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "rG" = (
 /obj/effect/turf_decal/crosswalk{
 	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "rM" = (
 /obj/effect/gibspawner/human/bodypartless,
 /obj/effect/decal/cleanable/crayon/puzzle/pin{
@@ -805,37 +838,37 @@
 	puzzle_id = "abandoned_warehouse"
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "rO" = (
 /obj/effect/decal/graffiti,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "rP" = (
 /obj/structure/closet/crate/dumpster,
 /obj/effect/spawner/random/occult/artifact,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "rT" = (
 /obj/effect/landmark/npcwall,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "rV" = (
 /obj/structure/table/no_smooth/modular_desk/corner{
 	dir = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "rY" = (
 /obj/structure/fence,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "sb" = (
 /obj/effect/decal/graffiti/large{
 	icon_state = "graffiti2";
 	pixel_x = -15
 	},
 /turf/cordon,
-/area/space)
+/area/misc/cordon)
 "sq" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 4;
@@ -845,96 +878,94 @@
 	icon_state = "trash7"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "sv" = (
 /obj/effect/decal/cleanable/glass,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "sx" = (
 /obj/machinery/light/small/red/dim/directional/north,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "sM" = (
 /obj/machinery/door/poddoor/shutters/preopen,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "sN" = (
 /obj/structure/chair/sofa/corp/right,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "sO" = (
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ta" = (
 /obj/effect/decal/pallet,
 /obj/structure/closet/crate/large,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "th" = (
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "tj" = (
 /obj/effect/turf_decal/bordur/corner/inverse{
 	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "tk" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash8"
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "tv" = (
 /obj/structure/closet/crate/large{
 	pixel_x = 11;
 	pixel_y = -3
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "tx" = (
 /obj/structure/table/wood{
 	is_flipped = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "tC" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 6
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "tP" = (
 /obj/darkpack_car/rand{
 	access = "triad";
 	dir = 9
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ul" = (
-/obj/transfer_point_vamp{
-	id = "residential_1"
-	},
 /obj/effect/turf_decal/bordur/inverse,
-/turf/closed/wall/vampwall/rich/old,
-/area/space)
+/obj/transfer_point_vamp/industrial_area,
+/turf/open/floor/plating/asphalt,
+/area/vtm)
 "ur" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "uv" = (
 /obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "uO" = (
 /obj/effect/decal/cleanable/blood/footprints{
 	dir = 4
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "uQ" = (
 /obj/structure/table,
 /obj/item/ammo_box/magazine/glock9mm,
@@ -943,71 +974,71 @@
 	pixel_x = 10
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "uS" = (
 /obj/effect/turf_decal/bordur/corner/inverse,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "uT" = (
 /turf/open/floor/city/toilet/large,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "vg" = (
 /obj/structure/vampipe{
 	pixel_y = 32
 	},
 /obj/structure/table,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "vh" = (
 /obj/structure/rack/wide/metal_shelf,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "vt" = (
 /obj/effect/turf_decal/bordur/inverse,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "vu" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash30"
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "vC" = (
 /obj/effect/decal/cleanable/glass,
 /obj/structure/fence,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "wh" = (
 /obj/machinery/light/directional/south,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "wj" = (
 /obj/structure/vampfence/rich{
 	pixel_y = 7
 	},
 /obj/structure/table,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "wq" = (
 /obj/machinery/light/small/broken/directional/north,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "wt" = (
 /obj/darkpack_car/track,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "wV" = (
 /mob/living/carbon/human/npc/hobo,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "wX" = (
 /obj/structure/barrels/rusty,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "xb" = (
 /obj/structure/barrels/rand,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "xf" = (
 /obj/structure/vampipe{
 	pixel_y = 32;
@@ -1015,7 +1046,7 @@
 	},
 /obj/structure/table,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "xh" = (
 /obj/effect/decal/pallet{
 	pixel_x = 3;
@@ -1026,56 +1057,56 @@
 	pixel_y = 8
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "xn" = (
 /turf/open/misc/grass{
 	color = "#BA8E23"
 	},
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "xo" = (
 /mob/living/basic/szlachta/fister/hostile,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "xA" = (
 /obj/structure/rack/food/rand,
 /obj/machinery/light/directional/west,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "xC" = (
 /obj/structure/vampipe{
 	pixel_y = 32
 	},
 /obj/structure/filingcabinet/chestdrawer,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "xE" = (
 /obj/machinery/light/small/broken/directional/east,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "yd" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "yl" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash30"
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "yn" = (
 /obj/structure/chair/sofa/corp/left,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "yq" = (
 /obj/structure/table/no_smooth/modular_desk,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "ys" = (
 /obj/machinery/light/small/red/dim/directional/south,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "yy" = (
 /obj/structure/vampdoor/old{
 	dir = 8
@@ -1083,7 +1114,7 @@
 /obj/effect/mapping_helpers/door/access/npc,
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "yA" = (
 /obj/structure/rack/wide/wood_shelf{
 	pixel_y = 12
@@ -1096,52 +1127,55 @@
 	desc = "They look like tracks left by dragging something heavy."
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "yC" = (
 /obj/structure/table/wood,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "yM" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/glass,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "yN" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "yV" = (
 /obj/effect/turf_decal/bordur{
 	dir = 10
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
+"yX" = (
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/industrial_outskirts/garage)
 "zh" = (
 /obj/structure/chair/office/darkpack/black,
 /obj/effect/decal/cleanable/blood/gibs/down,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "zi" = (
 /obj/structure/vampdoor/old,
 /obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
 /obj/effect/mapping_helpers/door/bash_difficulty/seven,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "zI" = (
 /obj/effect/gibspawner/human/bodypartless,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Az" = (
 /obj/structure/table/no_smooth/modular_desk/left,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "AJ" = (
 /obj/fake_sarcophagus,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "AK" = (
 /obj/structure/table,
 /obj/item/paper_bin{
@@ -1152,7 +1186,7 @@
 	pixel_y = 7
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "AP" = (
 /obj/structure/table,
 /obj/item/flashlight/lamp{
@@ -1160,27 +1194,27 @@
 	pixel_x = -7
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "AT" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 8
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Be" = (
 /obj/machinery/light/small/red/dim/directional/west,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Bs" = (
 /obj/structure/filingcabinet{
 	pixel_y = 22
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Bt" = (
 /mob/living/basic/szlachta/tanker/hostile,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "BU" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 1;
@@ -1190,43 +1224,43 @@
 	icon_state = "trash5"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Cn" = (
 /obj/effect/decal/cleanable/blood/oil,
 /obj/item/wrench,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Ct" = (
 /obj/machinery/light/small/broken/directional/west,
 /mob/living/basic/szlachta/tanker/hostile,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Cy" = (
 /obj/structure/table,
 /obj/item/flashlight/lantern/on{
 	pixel_y = 13
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "CD" = (
 /obj/effect/turf_decal/bordur{
 	dir = 10
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "CF" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 10;
 	color = "#50331a"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "CR" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash8"
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Da" = (
 /obj/structure/closet/crate/wooden,
 /obj/structure/closet/crate/large{
@@ -1234,17 +1268,17 @@
 	pixel_x = 2
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Do" = (
 /obj/structure/barrels/rand/rusty,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Dp" = (
 /obj/structure/railing/wooden_fence{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Dv" = (
 /obj/structure/table,
 /obj/item/clothing/head/utility/welding{
@@ -1252,17 +1286,17 @@
 	pixel_x = -5
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Dw" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 8
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "DK" = (
 /obj/effect/decal/pallet,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "DM" = (
 /obj/structure/chair/office/darkpack/green{
 	dir = 8
@@ -1272,50 +1306,56 @@
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "Ea" = (
 /obj/machinery/light/small/broken/directional/north,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ee" = (
 /obj/machinery/vending/snack{
 	pixel_y = 22;
 	density = 0
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ek" = (
 /obj/structure/vampipe{
 	icon_state = "piping7";
 	pixel_y = 32
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ev" = (
 /obj/machinery/light/directional/east,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
+"ED" = (
+/obj/structure/vampdoor/old{
+	dir = 4
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "EP" = (
 /obj/darkpack_car/rand{
 	access = "pentex";
 	dir = 1
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "ET" = (
 /obj/structure/platform/lowwall/brick_old/window,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "EZ" = (
 /obj/machinery/light/floor/lamppost/four,
 /obj/effect/turf_decal/bordur{
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Fh" = (
 /turf/closed/wall/vampwall/brick_old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Fj" = (
 /obj/machinery/light/small/red/dim/directional/north,
 /obj/structure/extinguisher_cabinet/directional/north,
@@ -1323,10 +1363,10 @@
 	dir = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Fq" = (
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Fr" = (
 /obj/structure/stairs/east{
 	dir = 1
@@ -1334,36 +1374,42 @@
 /obj/structure/barricade/wooden,
 /obj/structure/barricade/wooden/crude,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Fw" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 9;
 	color = "#50331a"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Fy" = (
 /obj/the_matrix,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm)
 "FI" = (
 /obj/effect/decal/cleanable/litter,
 /obj/effect/decal/cleanable/rubble,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "FX" = (
 /obj/effect/turf_decal/bordur{
 	dir = 5
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
+"FY" = (
+/obj/structure/rack/wide/metal_shelf{
+	dir = 8
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/garage)
 "FZ" = (
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Ga" = (
 /obj/structure/vampdoor/old,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "Gd" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash7"
@@ -1373,69 +1419,69 @@
 	pixel_x = 8
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Gg" = (
 /obj/structure/meateor_fluff/eyeball,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Gn" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash7"
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Go" = (
 /obj/structure/rack/wide/metal_shelf{
 	dir = 8
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Gq" = (
 /obj/structure/chair/plastic/darkpack{
 	dir = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "GF" = (
 /obj/structure/chair/wood/darkpack{
 	pixel_y = 12
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "GJ" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash8"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "GP" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash8"
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "GQ" = (
 /obj/structure/hedge,
 /obj/effect/decal/cleanable/cobweb/cobweb2,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Ho" = (
 /obj/structure/table,
 /obj/structure/vampfence/rich{
 	pixel_y = 7
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Hu" = (
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Hz" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash19"
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "HD" = (
 /obj/structure/vampipe{
 	pixel_y = 32;
@@ -1443,81 +1489,81 @@
 	},
 /obj/structure/closet/crate/bin,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "HE" = (
 /obj/structure/vampdoor/old,
 /obj/effect/mapping_helpers/door/access/npc,
 /obj/effect/mapping_helpers/door/lock,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "HW" = (
 /obj/effect/decal/graffiti/large,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Ia" = (
 /obj/structure/closet/crate/dumpster,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Ic" = (
 /obj/structure/vampdoor/old,
 /obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/lock_difficulty/four,
 /obj/effect/mapping_helpers/door/bash_difficulty/five,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ix" = (
 /obj/structure/barricade/wooden,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "IR" = (
 /obj/effect/decal/cleanable/cobweb,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "IT" = (
 /obj/structure/bricks,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Jc" = (
 /obj/structure/rack/wide/metal_shelf{
 	dir = 8
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Jq" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash7"
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Jr" = (
 /turf/closed/wall/vampwall/rustbad,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "JU" = (
 /obj/machinery/light/small/broken/directional/east,
 /turf/open/floor/city/toilet/large,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "JZ" = (
 /obj/machinery/light/small/broken/directional/west,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ka" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 5
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Ko" = (
 /obj/effect/decal/graffiti/large{
 	icon_state = "graffiti3";
 	pixel_x = 15
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Kt" = (
 /obj/structure/closet,
 /obj/item/stack/dollar/rand/hundred,
 /turf/open/floor/city/toilet/large,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Kw" = (
 /obj/structure/filingcabinet{
 	pixel_x = -6
@@ -1526,15 +1572,15 @@
 	pixel_x = 8
 	},
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "KH" = (
 /obj/effect/decal/cleanable/glass,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "KI" = (
 /obj/effect/decal/cleanable/vomit,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Lp" = (
 /obj/structure/closet/crate/coffin{
 	pixel_y = 6
@@ -1546,7 +1592,7 @@
 	pixel_y = 6
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Lt" = (
 /obj/effect/mapping_helpers/door/lock,
 /obj/effect/mapping_helpers/door/lock_difficulty/six,
@@ -1555,41 +1601,52 @@
 	},
 /obj/effect/mapping_helpers/door/bash_difficulty/eight,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ly" = (
 /obj/structure/chair/office/darkpack/blue{
 	dir = 4
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Lz" = (
 /obj/structure/fence/door,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "LA" = (
 /obj/effect/decal/cleanable/cardboard,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "LK" = (
 /obj/the_matrix,
 /turf/closed/wall/vampwall/rich/old,
-/area/space)
+/area/vtm)
+"LW" = (
+/obj/structure/vampfence/rich{
+	pixel_y = 7
+	},
+/obj/structure/table,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/shop/industrial_outskirts)
 "LZ" = (
 /obj/effect/turf_decal/crosswalk,
 /obj/effect/turf_decal/bordur/inverse,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
+"Ma" = (
+/obj/structure/table/wood,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/shop/industrial_outskirts)
 "Mh" = (
 /obj/effect/decal/pallet,
 /obj/item/storage/cans/sixbeer,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Mk" = (
 /obj/fusebox/transformer{
 	name = "jazz club transformer"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Mm" = (
 /obj/effect/decal/cleanable/blood/tracks{
 	dir = 1;
@@ -1599,15 +1656,15 @@
 	desc = "They look like tracks left by dragging something heavy."
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Mu" = (
 /obj/effect/turf_decal/asphaltline/alt,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Mx" = (
 /obj/structure/table,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "MF" = (
 /obj/structure/table/wood,
 /obj/item/paper_bin{
@@ -1615,42 +1672,42 @@
 	pixel_y = 7
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "MI" = (
 /obj/structure/fence{
 	dir = 4
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "MP" = (
 /obj/effect/turf_decal/bordur{
 	dir = 8
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "MR" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash8"
 	},
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "MS" = (
 /obj/structure/bed/maint,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "MT" = (
 /obj/machinery/light/floor/lamppost/one{
 	dir = 1
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "MU" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 1;
 	color = "#50331a"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "MZ" = (
 /obj/structure/flora/bush/style_2{
 	color = "#BA8E23"
@@ -1658,44 +1715,44 @@
 /turf/open/misc/grass{
 	color = "#BA8E23"
 	},
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Nr" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 5;
 	color = "#50331a"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ns" = (
 /obj/structure/bonfire/fire_barrel,
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ny" = (
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "NA" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash8"
 	},
 /mob/living/basic/szlachta/hostile,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "NE" = (
 /obj/effect/decal/cleanable/blood/oil,
 /obj/item/clothing/glasses/welding,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "NN" = (
 /obj/effect/turf_decal/bordur{
 	dir = 10
 	},
 /obj/machinery/light/floor/lamppost/four,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "NT" = (
 /obj/effect/decal/cleanable/trash,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "NW" = (
 /obj/structure/rack/wide/showcase{
 	pixel_y = 17;
@@ -1709,47 +1766,51 @@
 	desc = "They look like tracks left by dragging something heavy."
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "NX" = (
 /obj/effect/decal/cleanable/blood/gibs/down,
 /obj/item/flashlight/lantern,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
+"NZ" = (
+/obj/structure/table,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/garage)
 "Oz" = (
 /obj/item/newspaper{
 	pixel_x = 5;
 	pixel_y = 6
 	},
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "OC" = (
 /obj/structure/platform/lowwall/brick_old/window/reinforced,
 /turf/open/floor/plating/rough,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "ON" = (
 /obj/effect/decal/graffiti/large{
 	icon_state = "graffiti2";
 	pixel_x = -15
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "OR" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 1
 	},
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Pd" = (
 /obj/effect/decal/cleanable/blood/splatter/oil,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Pk" = (
 /obj/structure/chair/office/darkpack/blue{
 	dir = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Pr" = (
 /obj/structure/table/wood,
 /obj/item/storage/ashtray{
@@ -1757,31 +1818,35 @@
 	pixel_y = -1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "PS" = (
 /obj/structure/chair/comfy/darkpack{
 	color = "#FFECD5";
 	dir = 4
 	},
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Qf" = (
 /obj/effect/turf_decal/bordur{
 	dir = 9
 	},
 /obj/machinery/light/floor/lamppost/four,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
+"Ql" = (
+/obj/machinery/light/small/red/dim/directional/south,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/garage)
 "Qr" = (
 /obj/effect/decal/cleanable/trash/books,
 /turf/open/floor/plating/sidewalk,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Qt" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash5"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Qv" = (
 /obj/structure/closet/crate/bin{
 	pixel_x = 9;
@@ -1789,31 +1854,31 @@
 	density = 0
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "QA" = (
 /obj/structure/guncase,
 /obj/item/gun/ballistic/automatic/pistol/darkpack/glock19,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "QI" = (
 /obj/darkpack_car/track,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "QS" = (
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "QU" = (
 /obj/machinery/light/small/broken/directional/east,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "QW" = (
 /obj/structure/guncase,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ra" = (
 /obj/structure/noticeboard/directional/south,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "RN" = (
 /obj/structure/filingcabinet/chestdrawer{
 	pixel_x = -7
@@ -1822,13 +1887,13 @@
 	pixel_x = 8
 	},
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "RW" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 10
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Sb" = (
 /obj/structure/safe/open{
 	pixel_y = 11
@@ -1841,43 +1906,43 @@
 /obj/item/melee/sabre/vamp,
 /obj/item/gun/magic/hook,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Sd" = (
 /obj/effect/decal/graffiti/large,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Sj" = (
 /obj/effect/turf_decal/bordur/inverse,
 /obj/structure/roadsign/parking{
 	pixel_y = 28
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "SU" = (
 /obj/darkpack_car/track/volkswagen{
 	dir = 1
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Tg" = (
 /turf/closed/wall/vampwall/junk,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Ti" = (
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Tw" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "TA" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 4;
 	color = "#50331a"
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "TN" = (
 /obj/effect/turf_decal/crosswalk{
 	dir = 4
@@ -1886,40 +1951,40 @@
 	dir = 4
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "TZ" = (
 /obj/darkpack_car/retro/rand{
 	dir = 2
 	},
 /obj/effect/decal/cleanable/blood/oil,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Uc" = (
 /obj/structure/fluff/paper/stack{
 	dir = 6
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Ud" = (
 /obj/structure/closet/crate/bin{
 	pixel_x = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Ue" = (
 /obj/structure/platform/lowwall/junk/window,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "Ul" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash7"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Uw" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Ux" = (
 /obj/structure/rack/wide/metal_shelf,
 /obj/item/clothing/head/utility/hardhat{
@@ -1929,7 +1994,10 @@
 	},
 /obj/machinery/light/small/red/dim/directional/north,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
+"Uy" = (
+/turf/closed/wall/vampwall/brick_old,
+/area/vtm)
 "Uz" = (
 /obj/machinery/puzzle/password/pin/directional/north{
 	id = "abandoned_warehouse";
@@ -1940,22 +2008,22 @@
 	icon_state = "keypad"
 	},
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "UC" = (
 /obj/effect/decal/wallpaper/papers/four,
 /turf/closed/wall/vampwall/brick_old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "UL" = (
 /obj/effect/decal/cleanable/cardboard,
 /obj/effect/decal/cleanable/trash/big,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "UW" = (
 /obj/machinery/puzzle/keycardpad/directional/south{
 	id = "warehouse_boss"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Vl" = (
 /obj/structure/table/no_smooth/modular_desk,
 /obj/item/paper{
@@ -1965,11 +2033,11 @@
 	pixel_y = 6
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Vv" = (
 /obj/effect/decal/cleanable/blood/oil,
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "VI" = (
 /obj/machinery/light/small/red/dim/directional/north,
 /obj/structure/closet/crate/bin{
@@ -1978,57 +2046,64 @@
 	density = 0
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
+"VK" = (
+/obj/item/fireaxe{
+	pixel_x = -10;
+	pixel_y = 2
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/garage)
 "VU" = (
 /obj/structure/vampdoor/old{
 	dir = 4
 	},
 /turf/open/floor/city/toilet/large,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "VW" = (
 /obj/structure/closet,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Wn" = (
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 1
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Ws" = (
 /obj/structure/reagent_dispensers/cleaningfluid,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "Wv" = (
 /obj/structure/extinguisher_cabinet/directional/west,
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 8
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "WA" = (
 /obj/structure/stairs/east{
 	dir = 1
 	},
 /obj/structure/rack/tall/store_shelf,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "WG" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash19"
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "WW" = (
 /obj/effect/turf_decal/bordur/corner/inverse{
 	dir = 8
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "WX" = (
 /obj/effect/decal/wallpaper/grey,
 /turf/closed/wall/vampwall/brick_old,
-/area/space)
+/area/vtm/interior/shop/industrial_outskirts)
 "Xb" = (
 /obj/item/shard{
 	pixel_x = -6;
@@ -2039,13 +2114,13 @@
 	},
 /obj/effect/decal/cleanable/glass,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Xf" = (
 /obj/structure/chair/old/tzimisce{
 	dir = 1
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Xq" = (
 /obj/item/rag{
 	pixel_x = -6;
@@ -2058,7 +2133,11 @@
 	anchored = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
+"Xx" = (
+/obj/item/rag,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/industrial_outskirts)
 "XI" = (
 /obj/structure/rack/wide/metal_shelf{
 	dir = 8
@@ -2067,18 +2146,18 @@
 	pixel_y = 13
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "XP" = (
 /obj/structure/table,
 /obj/vampire_computer,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/garage)
 "XW" = (
 /obj/effect/decal/cleanable/blood/footprints{
 	dir = 1
 	},
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "Ya" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 1;
@@ -2088,77 +2167,84 @@
 	dir = 8
 	},
 /turf/open/floor/carpet/darkpack/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Yk" = (
 /obj/effect/decal/cleanable/blood/gibs/core,
 /turf/open/indestructible/necropolis/air,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Yx" = (
 /obj/structure/barricade/wooden/crude,
 /obj/structure/platform/lowwall/brick_old,
 /turf/open/floor/plating/rough,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Yz" = (
 /obj/structure/closet/crate/wooden,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "YF" = (
 /obj/effect/decal/cleanable/trash{
 	icon_state = "trash5"
 	},
 /obj/effect/decal/cleanable/blood/splatter/oil,
 /turf/open/floor/plating/sidewalk/poor,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 "YJ" = (
 /obj/machinery/light/small/broken/directional/east,
 /turf/open/floor/wood/smooth/old,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
+"YL" = (
+/obj/structure/extinguisher_cabinet/directional/north,
+/obj/effect/turf_decal/trimline/red/warning{
+	dir = 1
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/shop/industrial_outskirts)
 "YS" = (
 /obj/effect/decal/graffiti/large{
 	icon_state = "graffiti3";
 	pixel_x = 15
 	},
 /turf/cordon,
-/area/space)
+/area/misc/cordon)
 "YW" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 1
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "YY" = (
 /obj/effect/decal/cleanable/blood/footprints,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Za" = (
 /obj/effect/decal/pallet,
 /obj/structure/closet/crate/large,
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "Zh" = (
 /obj/structure/vampipe{
 	pixel_y = 32
 	},
 /turf/open/floor/plating/concrete,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "ZN" = (
 /turf/cordon,
-/area/space)
+/area/misc/cordon)
 "ZP" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 1
 	},
 /turf/open/floor/city/industrial,
-/area/space)
+/area/vtm/interior/industrial_outskirts/warehouse)
 "ZX" = (
 /obj/effect/turf_decal/crosswalk,
 /obj/effect/turf_decal/bordur/inverse{
 	dir = 1
 	},
 /turf/open/floor/plating/asphalt,
-/area/space)
+/area/vtm/outside/industrial_outskirts)
 
 (1,1,1) = {"
 ZN
@@ -2261,69 +2347,69 @@ ZN
 ZN
 ZN
 ZN
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+qZ
+qZ
+qZ
+qZ
+qZ
+qZ
+qZ
+qZ
+qZ
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
 ZN
 ZN
 ZN
@@ -2345,26 +2431,26 @@ ZN
 ZN
 ZN
 ZN
-Fh
-Fh
+Uy
+Uy
 ul
-iy
-fA
 pF
-Fh
-Fh
+pF
+pF
+Uy
+Uy
 IT
 gY
 wX
 WX
 my
 my
-hf
+fA
 xA
 my
-hf
-hf
-Fh
+fA
+fA
+qZ
 Qr
 Fq
 Fq
@@ -2407,7 +2493,7 @@ Fq
 Fq
 Fq
 Fq
-Fh
+Uy
 ZN
 ZN
 ZN
@@ -2429,25 +2515,25 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 Fq
 vt
 FZ
 FZ
 Wn
 Fq
-Fh
+Uy
 IT
 lO
 lO
 Ga
-hf
-hf
-hf
-hf
-hf
-hf
-hf
+fA
+fA
+fA
+fA
+fA
+fA
+fA
 ET
 Fq
 Fq
@@ -2491,9 +2577,9 @@ Fq
 Fq
 Fq
 Fq
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
 ZN
 "}
 (5,1,1) = {"
@@ -2513,25 +2599,25 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 Fq
 vt
 FZ
 FZ
 Wn
 Fq
-Fh
-Fh
+Uy
+Uy
 lO
 lO
 WX
-YW
-hf
-hf
-hf
-hf
-hf
-hf
+YL
+fA
+fA
+fA
+fA
+fA
+fA
 ET
 Fq
 Fq
@@ -2595,27 +2681,27 @@ ZN
 ZN
 ZN
 ZN
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
 FX
 vt
 FZ
 FZ
 Wn
 Fq
-Fh
+Uy
 lO
 lO
 lO
 WX
 my
 my
-hf
+fA
 my
 my
-hf
-hf
+fA
+fA
 ET
 Fq
 Fq
@@ -2661,7 +2747,7 @@ FZ
 FZ
 FZ
 Fy
-Fh
+Uy
 ZN
 "}
 (7,1,1) = {"
@@ -2679,7 +2765,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 tv
 yd
 Fq
@@ -2693,14 +2779,14 @@ lO
 lO
 lO
 ET
-hf
-hf
-hf
-hf
-hf
-hf
+fA
+fA
+fA
+fA
+fA
+fA
 wh
-Fh
+qZ
 Fq
 Fq
 vt
@@ -2745,7 +2831,7 @@ FZ
 FZ
 FZ
 Fy
-Fh
+Uy
 ZN
 "}
 (8,1,1) = {"
@@ -2763,7 +2849,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 lO
 yd
 Fq
@@ -2777,14 +2863,14 @@ lO
 lO
 lO
 ET
-hf
-hf
+fA
+fA
 WX
-Ho
-Ho
+ko
+ko
 qe
-wj
-Fh
+LW
+qZ
 Fq
 cF
 vt
@@ -2829,7 +2915,7 @@ Dw
 Dw
 Dw
 Fy
-Fh
+Uy
 ZN
 "}
 (9,1,1) = {"
@@ -2847,7 +2933,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 jX
 yd
 Fq
@@ -2862,13 +2948,13 @@ lO
 lO
 ET
 Ev
-hf
+fA
 HE
-hf
-hf
+fA
+fA
 DM
-hf
-Fh
+fA
+qZ
 ao
 Fq
 vt
@@ -2911,9 +2997,9 @@ Fq
 Fq
 Fq
 Fq
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
 ZN
 "}
 (10,1,1) = {"
@@ -2931,7 +3017,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 lO
 yd
 Fq
@@ -2944,15 +3030,15 @@ bV
 lO
 lO
 lO
-Fh
-Fh
-Fh
+qZ
+qZ
+qZ
 WX
 gG
-hf
+fA
 eK
 eK
-Fh
+qZ
 ao
 Fq
 vt
@@ -2997,7 +3083,7 @@ Fq
 Fq
 Fq
 Fq
-Fh
+Uy
 ZN
 "}
 (11,1,1) = {"
@@ -3015,7 +3101,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 lO
 yd
 Fq
@@ -3031,12 +3117,12 @@ lO
 dU
 lT
 xn
-Fh
-Fh
+qZ
+qZ
 yy
-Fh
-Fh
-Fh
+qZ
+qZ
+qZ
 Fq
 Fq
 vt
@@ -3081,7 +3167,7 @@ Fh
 Fh
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (12,1,1) = {"
@@ -3099,7 +3185,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 ON
 yd
 Fq
@@ -3116,11 +3202,11 @@ lO
 lT
 MZ
 WX
-hf
-hf
+fA
+fA
 hK
-yC
-Fh
+Ma
+qZ
 Fq
 Fq
 vt
@@ -3165,7 +3251,7 @@ Fh
 Fh
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (13,1,1) = {"
@@ -3183,7 +3269,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 gD
 yd
 Fq
@@ -3200,11 +3286,11 @@ lO
 lT
 iz
 WX
-Qv
-hf
-hf
+ku
+fA
+fA
 MF
-Fh
+qZ
 Fq
 Fq
 vt
@@ -3249,7 +3335,7 @@ bl
 Fh
 hc
 lO
-Fh
+Uy
 ZN
 "}
 (14,1,1) = {"
@@ -3267,7 +3353,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 gD
 yd
 Fq
@@ -3285,9 +3371,9 @@ lT
 xn
 WX
 pc
-hf
-hf
-hf
+fA
+fA
+fA
 HE
 Fq
 Fq
@@ -3333,7 +3419,7 @@ bl
 Fh
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (15,1,1) = {"
@@ -3343,15 +3429,15 @@ ZN
 ZN
 ZN
 ZN
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
 rO
 yd
 Fq
@@ -3370,9 +3456,9 @@ Dp
 WX
 Ws
 Ev
-hf
-hf
-Fh
+fA
+fA
+qZ
 Fq
 cF
 vt
@@ -3417,7 +3503,7 @@ Fh
 Jr
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (16,1,1) = {"
@@ -3426,8 +3512,8 @@ ZN
 ZN
 ZN
 ZN
-Fh
-Fh
+Uy
+Uy
 Do
 lO
 lO
@@ -3451,12 +3537,12 @@ lO
 lO
 lO
 lO
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
+qZ
+qZ
+qZ
+qZ
+qZ
+qZ
 FX
 Fq
 vt
@@ -3501,7 +3587,7 @@ Fh
 Jr
 lO
 Ia
-Fh
+Uy
 ZN
 "}
 (17,1,1) = {"
@@ -3510,7 +3596,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 Do
 lw
 lO
@@ -3585,16 +3671,16 @@ Fh
 Jr
 lO
 Ia
-Fh
+Uy
 ZN
 "}
 (18,1,1) = {"
 ZN
-Fh
-Fh
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
+Uy
+Uy
 lw
 lO
 lO
@@ -3669,13 +3755,13 @@ bl
 Jr
 lO
 lw
-Fh
+Uy
 ZN
 "}
 (19,1,1) = {"
 ZN
-Fh
-Fh
+Uy
+hv
 Fq
 Fq
 yV
@@ -3753,13 +3839,13 @@ bl
 Jr
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (20,1,1) = {"
 ZN
-Fh
-Fh
+Uy
+hv
 Fq
 Fq
 Fq
@@ -3837,12 +3923,12 @@ bl
 Jr
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (21,1,1) = {"
 ZN
-Fh
+Uy
 LK
 Tw
 Tw
@@ -3921,12 +4007,12 @@ Jr
 Fh
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (22,1,1) = {"
 ZN
-Fh
+Uy
 LK
 FZ
 FZ
@@ -4005,12 +4091,12 @@ bl
 Jr
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (23,1,1) = {"
 ZN
-Fh
+Uy
 LK
 FZ
 FZ
@@ -4089,12 +4175,12 @@ Jr
 Jr
 lO
 lO
-Fh
+Uy
 ZN
 "}
 (24,1,1) = {"
 ZN
-Fh
+Uy
 LK
 Dw
 Dw
@@ -4173,13 +4259,13 @@ Fh
 Fh
 eM
 lO
-Fh
+Uy
 ZN
 "}
 (25,1,1) = {"
 ZN
-Fh
-Fh
+Uy
+hv
 Fq
 Fq
 Fq
@@ -4257,13 +4343,13 @@ bl
 Fh
 Sd
 lO
-Fh
+Uy
 ZN
 "}
 (26,1,1) = {"
 ZN
-Fh
-Fh
+Uy
+hv
 Fq
 Fq
 kk
@@ -4341,16 +4427,16 @@ bl
 Fh
 DK
 lO
-Fh
+Uy
 ZN
 "}
 (27,1,1) = {"
 ZN
-Fh
-Fh
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
+Uy
+Uy
 lO
 lO
 lO
@@ -4425,7 +4511,7 @@ bl
 Fh
 MS
 lO
-Fh
+Uy
 ZN
 "}
 (28,1,1) = {"
@@ -4434,7 +4520,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 lO
 QI
 lO
@@ -4509,7 +4595,7 @@ Fh
 Jr
 ob
 co
-Fh
+Uy
 ZN
 "}
 (29,1,1) = {"
@@ -4518,7 +4604,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 DK
 lO
 UL
@@ -4591,9 +4677,9 @@ Ti
 Ti
 Jr
 Fh
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
 ZN
 "}
 (30,1,1) = {"
@@ -4685,14 +4771,14 @@ ZN
 ZN
 Tg
 ag
-hf
-hf
-oI
+iy
+iy
+FY
 Be
-oI
-hf
+FY
+iy
 lQ
-hf
+iy
 Tg
 Fq
 Fq
@@ -4768,15 +4854,15 @@ ZN
 ZN
 ZN
 Tg
-hf
-hf
-FZ
-FZ
-FZ
+iy
+iy
+yX
+yX
+yX
 NE
 Vv
-FZ
-FZ
+yX
+yX
 iK
 Tw
 Tw
@@ -4852,15 +4938,15 @@ ZN
 ZN
 ZN
 Tg
-hf
-hf
-FZ
-FZ
-FZ
+iy
+iy
+yX
+yX
+yX
 TZ
 Vv
-FZ
-FZ
+yX
+yX
 iK
 FZ
 FZ
@@ -4888,7 +4974,7 @@ hf
 hf
 hf
 hf
-Ga
+cW
 hf
 hf
 GJ
@@ -4937,14 +5023,14 @@ ZN
 ZN
 Tg
 cH
-hf
-FZ
-FZ
+iy
+yX
+yX
 Vv
-FZ
+yX
 Cn
-FZ
-FZ
+yX
+yX
 iK
 Dw
 Dw
@@ -5021,14 +5107,14 @@ ZN
 ZN
 Tg
 Xq
-hf
-hf
-hf
-hf
-hf
+iy
+iy
+iy
+iy
+iy
 eC
 eC
-hf
+iy
 Tg
 Fq
 Fq
@@ -5105,14 +5191,14 @@ ZN
 ZN
 Tg
 Ux
-hf
-hf
-hf
-hf
-hf
-hf
-hf
-ys
+iy
+iy
+iy
+iy
+iy
+iy
+iy
+Ql
 Tg
 HW
 Fq
@@ -5143,7 +5229,7 @@ Fh
 Fh
 Fh
 Fh
-fw
+ED
 Fh
 Fh
 Fh
@@ -5188,15 +5274,15 @@ ZN
 ZN
 ZN
 Tg
-hf
-hf
-hf
-hf
-hf
-hf
-hf
-hf
-hf
+VK
+iy
+iy
+iy
+iy
+iy
+iy
+iy
+iy
 Tg
 Fq
 Fq
@@ -5273,14 +5359,14 @@ ZN
 ZN
 Tg
 Dv
-hf
-FZ
-FZ
-FZ
-FZ
-FZ
-FZ
-FZ
+iy
+yX
+yX
+yX
+yX
+yX
+yX
+yX
 iK
 Tw
 Tw
@@ -5357,14 +5443,14 @@ ZN
 ZN
 Tg
 dm
-hf
-FZ
-FZ
-FZ
+iy
+yX
+yX
+yX
 SU
-FZ
-FZ
-FZ
+yX
+yX
+yX
 iK
 FZ
 FZ
@@ -5440,15 +5526,15 @@ ZN
 ZN
 ZN
 Tg
-Mx
-hf
-FZ
-FZ
-FZ
-FZ
-FZ
-FZ
-FZ
+NZ
+iy
+yX
+yX
+yX
+yX
+yX
+yX
+yX
 iK
 Dw
 Dw
@@ -5524,14 +5610,14 @@ ZN
 ZN
 ZN
 Tg
-hf
-hf
-hf
-hf
+iy
+iy
+iy
+iy
 db
-hf
+iy
 oq
-hf
+iy
 Ud
 Tg
 Fq
@@ -5608,8 +5694,8 @@ ZN
 ZN
 ZN
 Tg
-hf
-oI
+iy
+FY
 Tg
 fw
 Tg
@@ -5695,10 +5781,10 @@ Tg
 Tg
 Tg
 Tg
-hf
-hf
+iy
+iy
 XP
-Mx
+NZ
 AP
 Ue
 pV
@@ -5779,9 +5865,9 @@ ZN
 ZN
 ZN
 Tg
-sx
-hf
-hf
+jc
+iy
+iy
 jQ
 hL
 Ue
@@ -5863,11 +5949,11 @@ ZN
 ZN
 ZN
 Tg
-hf
-hf
-hf
+iy
+iy
+iy
 Ly
-hf
+iy
 Ue
 dn
 lO
@@ -6031,15 +6117,15 @@ ZN
 ZN
 ZN
 Tg
-hf
-hf
-hf
-hf
-hf
+iy
+iy
+iy
+iy
+iy
 Gq
 Ue
 lO
-lO
+Xx
 CD
 ja
 Fq
@@ -6115,11 +6201,11 @@ ZN
 ZN
 ZN
 Tg
-sx
-hf
-hf
-hf
-hf
+jc
+iy
+iy
+iy
+iy
 Gq
 Ue
 lO
@@ -6200,11 +6286,11 @@ ZN
 ZN
 Tg
 sN
-hf
+iy
 yC
-hf
-hf
-ys
+iy
+iy
+Ql
 Tg
 lO
 lO
@@ -6284,12 +6370,12 @@ ZN
 ZN
 Tg
 yn
-hf
+iy
 Pr
-hf
-hf
-hf
-Ga
+iy
+iy
+iy
+qz
 lO
 lO
 lO
@@ -6329,7 +6415,7 @@ pN
 hf
 hf
 hf
-Ga
+cW
 hf
 hf
 Fh
@@ -6367,12 +6453,12 @@ ZN
 ZN
 ZN
 Tg
-hf
-hf
-hf
-hf
-hf
-hf
+iy
+iy
+iy
+iy
+iy
+iy
 Tg
 lO
 lO
@@ -6402,7 +6488,7 @@ Ny
 Ny
 hf
 hf
-Ga
+cW
 hf
 hf
 Ny
@@ -6452,10 +6538,10 @@ ZN
 ZN
 Tg
 GQ
-hf
+iy
 nr
 nr
-hf
+iy
 qG
 Tg
 lO
@@ -6625,23 +6711,23 @@ ZN
 ZN
 ZN
 ZN
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
 lO
 lO
 lO
@@ -6725,7 +6811,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 lO
 lO
 lO
@@ -6809,7 +6895,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 rT
 rT
 rT
@@ -6893,7 +6979,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 Ko
 lO
 lO
@@ -6977,7 +7063,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 wV
 lO
 lO
@@ -7006,7 +7092,7 @@ Ny
 hf
 hf
 hf
-Ga
+cW
 hf
 Ny
 Ny
@@ -7061,7 +7147,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 cv
 lO
 xh
@@ -7078,7 +7164,7 @@ Fh
 Fh
 Fh
 Fh
-fw
+ED
 Fh
 Fh
 Fh
@@ -7145,7 +7231,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 wV
 dU
 gM
@@ -7229,7 +7315,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 dU
 lO
 lO
@@ -7313,7 +7399,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 rT
 rT
 rT
@@ -7397,7 +7483,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 lO
 lO
 lO
@@ -7424,7 +7510,7 @@ Fh
 Fh
 Fh
 Fh
-aN
+iw
 Fh
 Fh
 Fh
@@ -7481,7 +7567,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 gZ
 lO
 lO
@@ -7512,7 +7598,7 @@ aN
 dU
 lO
 Ia
-Fh
+Uy
 ZN
 ZN
 ZN
@@ -7565,7 +7651,7 @@ ZN
 ZN
 ZN
 ZN
-Fh
+Uy
 mS
 lO
 lO
@@ -7596,7 +7682,7 @@ dU
 lO
 lO
 Ia
-Fh
+Uy
 ZN
 ZN
 ZN
@@ -7649,38 +7735,38 @@ ZN
 ZN
 ZN
 ZN
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
-Fh
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
+Uy
 ZN
 ZN
 ZN
