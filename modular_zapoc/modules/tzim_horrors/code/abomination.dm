@@ -7,8 +7,8 @@
 /mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination
 	name = "the Imperfect"
 	desc = "A horrid being that can barely be registered as once human, or at least, many humen. Skin sloughts off itself, and it's heads weep out in pain... and yet, it still stands. Bloodthirsty, enraged blindly against all who treads before it's path."
-	health = 2000
-	maxHealth = 2000
+	health = 1800
+	maxHealth = 1800
 
 	icon_state = "abomination"
 	icon_living = "abomination"
@@ -21,13 +21,13 @@
 	attack_sound = 'sound/effects/magic/demon_attack1.ogg'
 	attack_vis_effect = ATTACK_EFFECT_CLAW
 	speak_emote = list("roars")
-	armour_penetration = 40
+	armour_penetration = 10
 	melee_damage_lower = 40
 	melee_damage_upper = 40
 	vision_range = 9
 	aggro_vision_range = 18
 	speed = 6
-	move_to_delay = 2
+	move_to_delay = 4
 	loot = list()
 	butcher_results = list()
 	guaranteed_butcher_results = list(/obj/item/food/meat/slab/human = 8)
@@ -43,9 +43,10 @@
 	attack_action_types = list(/datum/action/innate/elite_attack/tentacle_patch,
 								/datum/action/innate/elite_attack/abomination_charge,
 								/datum/action/innate/elite_attack/bone_circle,
-								/datum/action/innate/elite_attack/slaughter)
+								/datum/action/innate/elite_attack/spawn_bretheren)
 
 	COOLDOWN_DECLARE(random_tentacle)
+	var/list/mob/living/basic/szlachta/hostile/bretheren_list = list()
 
 /mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/Initialize(mapload)
 	. = ..()
@@ -142,13 +143,12 @@
 	for(var/i in 1 to 2)
 		if(bretheren_list.len >= 8)
 			return
-		var/mob/living/basic/szlachta/hostile/bretheren = new /mob/living/basic/szlachta/hostile(loc)
-		new_bretheren.GiveTarget(target)
+		var/mob/living/basic/szlachta/hostile/new_bretheren = new /mob/living/basic/szlachta/hostile(loc)
 		SET_FACTION_AND_ALLIES_FROM(new_bretheren, src)
 		visible_message(span_boldwarning("[new_bretheren] appears below [src]!"))
 		register_bretheren(new_bretheren)
 
-/mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/proc/remove_bretheren(atom/bretheren)
+/mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/proc/register_bretheren(atom/bretheren)
 	bretheren_list += bretheren
 	RegisterSignals(bretheren, list(COMSIG_QDELETING, COMSIG_LIVING_DEATH), PROC_REF(remove_bretheren))
 
