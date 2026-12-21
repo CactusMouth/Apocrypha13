@@ -14,7 +14,7 @@
 	icon_living = "abomination"
 	icon_dead = "abomination_dead"
 	icon = 'modular_zapoc/modules/tzim_horrors/icons/abomination.dmi'
-	faction = list(FACTION_HOSTILE)
+	faction = list(FACTION_HOSTILE, FACTION_BOSS)
 
 	attack_verb_continuous = "claws"
 	attack_verb_simple = "claw"
@@ -26,8 +26,8 @@
 	melee_damage_upper = 40
 	vision_range = 9
 	aggro_vision_range = 18
-	speed = 6
-	move_to_delay = 4
+	speed = 3
+	move_to_delay = 2
 	loot = list()
 	butcher_results = list()
 	guaranteed_butcher_results = list(/obj/item/food/meat/slab/human = 8)
@@ -41,7 +41,8 @@
 	var/charging = FALSE
 
 	attack_action_types = list(/datum/action/innate/elite_attack/tentacle_patch,
-								/datum/action/innate/elite_attack/abomination_charge,
+								//datum/action/innate/elite_attack/abomination_charge,
+								/datum/action/innate/elite_attack/bone_directional,
 								/datum/action/innate/elite_attack/bone_circle,
 								/datum/action/innate/elite_attack/spawn_bretheren)
 
@@ -58,11 +59,17 @@
 	chosen_message = span_boldwarning("You are now attacking with a patch of tentacles.")
 	chosen_attack_num = ABOMINATION_TENTACLES
 
-/datum/action/innate/elite_attack/abomination_charge
-	name = "Abomination Charge"
-	button_icon_state = "legionnaire_charge"
-	chosen_message = span_boldwarning("You will attempt to grab your opponent and throw them.")
-	chosen_attack_num = ABOMINATION_CHARGE
+/datum/action/innate/elite_attack/bone_directional
+	name = "Triple Shot"
+	button_icon_state = "herald_trishot"
+	chosen_message = span_boldwarning("You are now firing three shots in your chosen direction.")
+	chosen_attack_num = BONE_DIRECTIONAL
+
+//datum/action/innate/elite_attack/abomination_charge
+	//name = "Abomination Charge"
+	//button_icon_state = "legionnaire_charge"
+	//chosen_message = span_boldwarning("You will attempt to grab your opponent and throw them.")
+	//chosen_attack_num = ABOMINATION_CHARGE
 
 /datum/action/innate/elite_attack/bone_circle
 	name = "Bone Circle"
@@ -81,8 +88,10 @@
 		switch(chosen_attack)
 			if(ABOMINATION_TENTACLES)
 				abomination_tentacles(target)
-			if(ABOMINATION_CHARGE)
-				abomination_charge()
+			//if(ABOMINATION_CHARGE)
+				//abomination_charge()
+			if(BONE_DIRECTIONAL)
+				bone_directional()
 			if(BONE_CIRCLE)
 				bone_circle()
 			if(SPAWN_BRETHEREN)
@@ -92,8 +101,10 @@
 	switch(aiattack)
 		if(ABOMINATION_TENTACLES)
 			abomination_tentacles(target)
-		if(ABOMINATION_CHARGE)
-			abomination_charge()
+		//if(ABOMINATION_CHARGE)
+			//abomination_charge()
+		if(BONE_DIRECTIONAL)
+			bone_directional()
 		if(BONE_CIRCLE)
 			bone_circle()
 		if(SPAWN_BRETHEREN)
@@ -162,7 +173,7 @@
 	))
 
 
-/mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/proc/abomination_charge(target)
+/* /mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/proc/abomination_charge(target) Couldn't figure out the issue for this
 	ranged_cooldown = world.time + 4.0 SECONDS
 	charging = TRUE
 	var/dir_to_target = get_dir(get_turf(src), get_turf(target))
@@ -172,7 +183,7 @@
 		T = get_step(T, dir_to_target)
 	playsound(src,'sound/effects/magic/demon_attack1.ogg', 200, 1)
 	visible_message(span_boldwarning("[src] prepares to charge!"))
-	addtimer(CALLBACK(src, PROC_REF(abomination_charge_2), dir_to_target, 0), 0.4 SECONDS)
+	addtimer(CALLBACK(src, PROC_REF(abomination_charge_2), dir_to_target, 0), 1 SECONDS)
 
 /mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/proc/abomination_charge_2(move_dir, times_ran)
 	if(times_ran >= 6)
@@ -202,7 +213,7 @@
 		trample_target.safe_throw_at(throwtarget, 10, 1, src)
 		trample_target.Paralyze(20)
 		trample_target.adjust_brute_loss(melee_damage_upper)
-	addtimer(CALLBACK(src, PROC_REF(abomination_charge_2), move_dir, (times_ran + 1)), 0.7)
+	addtimer(CALLBACK(src, PROC_REF(abomination_charge_2), move_dir, (times_ran + 1)), 0.7) */
 
 /mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/proc/bone_circle(offset)
 	var/static/list/directional_shot_angles = list(0, 45, 90, 135, 180, 225, 270, 315)
@@ -228,13 +239,27 @@
 		T = get_step(T, i)
 		new /obj/effect/goliath_tentacle/abomination(T, owner)
 
-/obj/effect/temp_visual/dragon_swoop/abomination
+/mob/living/simple_animal/hostile/asteroid/elite/tzim_abomination/proc/bone_directional(target)
+	ranged_cooldown = world.time + 30
+	playsound(get_turf(src), 'sound/effects/magic/clockwork/invoke_general.ogg', 20, TRUE)
+	var/target_turf = get_turf(target)
+	var/angle_to_target = get_angle(src, target_turf)
+	shoot_projectile(target_turf, angle_to_target, FALSE, TRUE)
+	addtimer(CALLBACK(src, PROC_REF(shoot_projectile), target_turf, angle_to_target, FALSE, TRUE), 0.2 SECONDS)
+	addtimer(CALLBACK(src, PROC_REF(shoot_projectile), target_turf, angle_to_target, FALSE, TRUE), 0.4 SECONDS)
+	if(health < maxHealth * 0.5 && !is_mirror)
+		playsound(get_turf(src), 'sound/effects/magic/clockwork/invoke_general.ogg', 20, TRUE)
+		addtimer(CALLBACK(src, PROC_REF(shoot_projectile), target_turf, angle_to_target, FALSE, TRUE), 1 SECONDS)
+		addtimer(CALLBACK(src, PROC_REF(shoot_projectile), target_turf, angle_to_target, FALSE, TRUE), 1.2 SECONDS)
+		addtimer(CALLBACK(src, PROC_REF(shoot_projectile), target_turf, angle_to_target, FALSE, TRUE), 1.4 SECONDS)
+
+/* /obj/effect/temp_visual/dragon_swoop/abomination
 	duration = 10
 	color = rgb(0,0,0)
 
 /obj/effect/temp_visual/dragon_swoop/abomination/Initialize(mapload)
 	. = ..()
-	transform *= 0.33
+	transform *= 0.33 */
 
 #undef ABOMINATION_TENTACLES
 #undef ABOMINATION_CHARGE

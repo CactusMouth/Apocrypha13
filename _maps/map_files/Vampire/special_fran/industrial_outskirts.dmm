@@ -159,7 +159,7 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "db" = (
-/obj/machinery/light/small/red/dim/directional/east,
+/obj/machinery/light/directional/east,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/garage)
 "dg" = (
@@ -326,7 +326,10 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "hg" = (
-/obj/machinery/door/poddoor/shutters/indestructible,
+/obj/machinery/door/poddoor/shutters/indestructible{
+	dir = 1;
+	id = "warehouse_boss"
+	},
 /turf/open/floor/city/industrial,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "hm" = (
@@ -450,7 +453,7 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/industrial_outskirts)
 "jc" = (
-/obj/machinery/light/small/red/dim/directional/north,
+/obj/machinery/light/directional/north,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/garage)
 "jo" = (
@@ -555,6 +558,10 @@
 "lf" = (
 /obj/machinery/light/small/broken/directional/west,
 /turf/open/indestructible/necropolis/air,
+/area/vtm/interior/industrial_outskirts/warehouse)
+"li" = (
+/obj/effect/decal/cleanable/blood/gibs/limb,
+/turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "lo" = (
 /obj/structure/table/no_smooth/modular_desk/right{
@@ -683,6 +690,13 @@
 /obj/structure/table/no_smooth/wood/cablereel,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/industrial_outskirts)
+"oh" = (
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/industrial_outskirts)
 "ok" = (
 /obj/machinery/door/poddoor/shutters/indestructible{
 	dir = 4;
@@ -712,7 +726,7 @@
 	icon_state = "gen";
 	icon = 'modular_darkpack/modules/electricity/icons/electricity.dmi';
 	name = "old generator";
-	desc = "Power the controlled area with pure electricity. This one is old, and does not work."
+	desc = "Power the controlled area with pure electricity. "
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
@@ -832,12 +846,11 @@
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/industrial_outskirts)
 "rM" = (
-/obj/effect/gibspawner/human/bodypartless,
 /obj/effect/decal/cleanable/crayon/puzzle/pin{
 	pixel_y = 4;
-	puzzle_id = "abandoned_warehouse"
+	puzzle_id = "warehouse_loot"
 	},
-/turf/open/indestructible/necropolis/air,
+/turf/open/floor/city/industrial,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "rO" = (
 /obj/effect/decal/graffiti,
@@ -863,12 +876,10 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/industrial_outskirts)
 "sb" = (
-/obj/effect/decal/graffiti/large{
-	icon_state = "graffiti2";
-	pixel_x = -15
-	},
-/turf/cordon,
-/area/misc/cordon)
+/obj/structure/closet,
+/obj/item/clothing/head/vampire/hardhat,
+/turf/open/indestructible/necropolis/air,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "sq" = (
 /obj/effect/turf_decal/siding/brown{
 	dir = 4;
@@ -919,6 +930,11 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/industrial_outskirts)
+"to" = (
+/obj/structure/table,
+/obj/item/clothing/head/vampire/hardhat,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "tv" = (
 /obj/structure/closet/crate/large{
 	pixel_x = 11;
@@ -927,9 +943,7 @@
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/industrial_outskirts)
 "tx" = (
-/obj/structure/table/wood{
-	is_flipped = 1
-	},
+/obj/structure/table/wood,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "tC" = (
@@ -956,6 +970,10 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/industrial_outskirts)
+"us" = (
+/obj/machinery/light/red/dim/directional/north,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "uv" = (
 /obj/effect/decal/cleanable/blood/drip,
 /turf/open/floor/plating/sidewalk/poor,
@@ -1067,6 +1085,10 @@
 /mob/living/basic/szlachta/fister/hostile,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
+"xs" = (
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "xA" = (
 /obj/structure/rack/food/rand,
 /obj/machinery/light/directional/west,
@@ -1118,13 +1140,6 @@
 "yA" = (
 /obj/structure/rack/wide/wood_shelf{
 	pixel_y = 12
-	},
-/obj/effect/decal/cleanable/blood/tracks{
-	dir = 1;
-	color = "#808080";
-	name = "movement tracks";
-	dry_desc = "They look like tracks left by dragging something heavy.";
-	desc = "They look like tracks left by dragging something heavy."
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
@@ -1185,6 +1200,7 @@
 /obj/item/pen{
 	pixel_y = 7
 	},
+/obj/machinery/light/red/dim/directional/north,
 /turf/open/indestructible/necropolis/air,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "AP" = (
@@ -1202,7 +1218,7 @@
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/industrial_outskirts)
 "Be" = (
-/obj/machinery/light/small/red/dim/directional/west,
+/obj/machinery/light/directional/west,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/garage)
 "Bs" = (
@@ -1362,6 +1378,7 @@
 /obj/effect/turf_decal/trimline/red/warning{
 	dir = 1
 	},
+/obj/effect/decal/cleanable/blood/oil,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "Fq" = (
@@ -1648,13 +1665,7 @@
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "Mm" = (
-/obj/effect/decal/cleanable/blood/tracks{
-	dir = 1;
-	color = "#808080";
-	name = "movement tracks";
-	dry_desc = "They look like tracks left by dragging something heavy.";
-	desc = "They look like tracks left by dragging something heavy."
-	},
+/obj/machinery/light/red/dim/directional/east,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "Mu" = (
@@ -1724,7 +1735,7 @@
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "Ns" = (
-/obj/structure/bonfire/fire_barrel,
+/obj/structure/bonfire/prelit/fire_barrel,
 /turf/open/floor/city/industrial,
 /area/vtm/interior/industrial_outskirts/warehouse)
 "Ny" = (
@@ -1757,13 +1768,6 @@
 /obj/structure/rack/wide/showcase{
 	pixel_y = 17;
 	density = 0
-	},
-/obj/effect/decal/cleanable/blood/tracks{
-	dir = 1;
-	color = "#808080";
-	name = "movement tracks";
-	dry_desc = "They look like tracks left by dragging something heavy.";
-	desc = "They look like tracks left by dragging something heavy."
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/warehouse)
@@ -1819,6 +1823,14 @@
 	},
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/garage)
+"Pt" = (
+/obj/effect/puzzle_poddoor_open{
+	id = "warehouse_boss";
+	queue_id = "warehouse_boss";
+	name = "puzzle-shutters relay"
+	},
+/turf/closed/wall/vampwall/brick_old,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "PS" = (
 /obj/structure/chair/comfy/darkpack{
 	color = "#FFECD5";
@@ -1834,7 +1846,7 @@
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/industrial_outskirts)
 "Ql" = (
-/obj/machinery/light/small/red/dim/directional/south,
+/obj/machinery/light/directional/south,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/garage)
 "Qr" = (
@@ -1943,6 +1955,14 @@
 	},
 /turf/open/floor/carpet/darkpack/old,
 /area/vtm/interior/industrial_outskirts/warehouse)
+"TD" = (
+/obj/effect/puzzle_poddoor_open{
+	icon = 'icons/effects/mapping_helpers.dmi';
+	id = "warehouse_loot";
+	queue_id = "warehouse_loot"
+	},
+/turf/closed/wall/vampwall/brick_old,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "TN" = (
 /obj/effect/turf_decal/crosswalk{
 	dir = 4
@@ -1952,6 +1972,11 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/industrial_outskirts)
+"TT" = (
+/obj/structure/closet,
+/obj/item/wrench,
+/turf/open/floor/city/toilet/large,
+/area/vtm/interior/industrial_outskirts/warehouse)
 "TZ" = (
 /obj/darkpack_car/retro/rand{
 	dir = 2
@@ -1992,7 +2017,7 @@
 	pixel_y = 21;
 	anchored = 1
 	},
-/obj/machinery/light/small/red/dim/directional/north,
+/obj/machinery/light/directional/north,
 /turf/open/floor/plating/concrete,
 /area/vtm/interior/industrial_outskirts/garage)
 "Uy" = (
@@ -2001,11 +2026,7 @@
 "Uz" = (
 /obj/machinery/puzzle/password/pin/directional/north{
 	id = "abandoned_warehouse";
-	late_initialize_pop = 1;
-	pixel_y = 28;
-	pixel_x = 4;
-	icon = 'modular_darkpack/modules/vaults/icons/keypad.dmi';
-	icon_state = "keypad"
+	pixel_y = 27
 	},
 /turf/open/indestructible/necropolis/air,
 /area/vtm/interior/industrial_outskirts/warehouse)
@@ -3818,7 +3839,7 @@ Ny
 Ti
 Ti
 Ti
-kT
+Ti
 Ny
 Ti
 Ti
@@ -4417,7 +4438,7 @@ Ti
 Ti
 Ti
 Ti
-kT
+Ti
 Ny
 bl
 bl
@@ -4578,7 +4599,7 @@ Ny
 js
 Ny
 Yk
-Ny
+Gg
 Ny
 Ti
 Ti
@@ -4661,7 +4682,7 @@ Ny
 Ny
 mU
 AJ
-rM
+zI
 Ny
 Ny
 Ny
@@ -4717,7 +4738,7 @@ lO
 lO
 OC
 yA
-Mm
+hf
 hf
 yq
 Pk
@@ -4743,7 +4764,7 @@ Ti
 Ti
 Ny
 zI
-Ny
+Gg
 lx
 Ny
 Ny
@@ -4800,8 +4821,8 @@ MI
 lO
 lO
 OC
-Mm
-Mm
+hf
+hf
 hf
 rV
 aG
@@ -4831,7 +4852,7 @@ Ny
 Ny
 Ny
 Ny
-Ti
+rM
 Ti
 Ti
 Ti
@@ -5148,7 +5169,7 @@ hf
 hf
 hf
 UW
-Fh
+Pt
 Ti
 mQ
 Ti
@@ -5193,9 +5214,9 @@ Tg
 Ux
 iy
 iy
-iy
-iy
-iy
+Ql
+Tg
+jc
 iy
 iy
 Ql
@@ -5221,7 +5242,7 @@ FX
 KH
 OC
 NW
-Mm
+hf
 hf
 hf
 hf
@@ -5304,8 +5325,8 @@ FZ
 yd
 Fq
 OC
-Mm
-Mm
+hf
+hf
 QU
 hf
 Fh
@@ -5473,7 +5494,7 @@ yd
 Fq
 Fh
 Fh
-hf
+li
 hf
 Fh
 wq
@@ -5565,7 +5586,7 @@ hf
 hf
 pN
 hf
-hf
+xs
 pd
 hf
 Fh
@@ -5667,7 +5688,7 @@ Ny
 Ti
 Ti
 Ti
-kT
+Ti
 CR
 Ti
 Ny
@@ -5685,7 +5706,7 @@ Ti
 Ti
 Jr
 ZN
-sb
+ZN
 ZN
 ZN
 ZN
@@ -5803,8 +5824,8 @@ EP
 FZ
 FZ
 FZ
-FZ
 lC
+FZ
 yd
 Fq
 Fh
@@ -5813,7 +5834,7 @@ oF
 uT
 Ny
 uT
-VW
+sb
 Fh
 YW
 hf
@@ -6065,7 +6086,7 @@ VW
 uT
 uT
 uT
-oF
+TT
 Jr
 Za
 hf
@@ -6237,13 +6258,13 @@ oF
 Fh
 Mh
 hf
-hf
+Mm
 hf
 hf
 Fh
 bl
 Ny
-Mx
+to
 lf
 Ny
 Ny
@@ -6503,7 +6524,7 @@ Fh
 Ny
 hf
 Fh
-QS
+us
 MU
 th
 Vl
@@ -6561,7 +6582,7 @@ MP
 MP
 MP
 MP
-MP
+oh
 MP
 Fh
 bl
@@ -6594,7 +6615,7 @@ eX
 th
 if
 Fh
-Fh
+TD
 ok
 Fh
 Fh
@@ -7083,7 +7104,7 @@ hf
 hf
 xo
 hf
-hf
+Mm
 hf
 hf
 Ny
